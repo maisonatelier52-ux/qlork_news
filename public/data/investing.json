@@ -1,6 +1,61 @@
 [
   {
   "category": "investing",
+  "topic": "US Investing",
+  "slug": "us-stocks-worst-november-since-2008-alphabet-rally",
+  "title": "Stocks Rebound as S&P 500 Ends Its Worst November Since 2008",
+  "image": "/images/news-img/us-stocks-worst-november-since-2008-alphabet-rally.webp",
+  "date": "December 1, 2026",
+  "shortdescription": "Wall Street closed November with a rally led by Alphabet and AI stocks, but the S&P 500 lost 3.1% for the month and a Fed rate hike looms next week.",
+  "sub": [
+    {
+      "title": "A Rough Month Ends on a Better Note",
+      "descr": "November was a hard month for American investors, with doubts about the artificial intelligence boom, higher bond yields and worries about interest rates all pulling stocks lower. But the final trading day brought some relief, as technology shares rebounded and the major indexes finished higher for a second session in a row. If you are trying to follow the latest US investing news, here is a plain-English look at how the month ended, what it means for your portfolio and what to watch next. This is for information only and is not investment advice."
+    },
+    {
+      "title": "How the Market Closed on Monday",
+      "descr": "On Monday, November 30, the Dow Jones Industrial Average rose 48.79 points, or 0.10%, to 50,823.73. The S&P 500 gained 47.24 points, or 0.65%, to 7,344.73, and the Nasdaq Composite climbed 349.71 points, or 1.45%, to 24,479.21. It was the second straight day of gains, according to Reuters. Even so, six of the 11 sectors in the S&P 500 fell, and decliners outnumbered advancers by about 1.6 to 1, so the rebound was led by a narrow group of technology stocks rather than the whole market."
+    },
+    {
+      "title": "November Scorecard: The Worst Since 2008",
+      "descr": "For the month, the S&P 500 lost 3.1%, its third straight monthly decline and its biggest monthly drop since March, according to Reuters. The Nasdaq fell 3.8% after a 5.3% drop in October, and the Dow lost about 1.8%. The Motley Fool and other reports described it as the weakest November for the S&P 500 and Nasdaq since the 2008 financial crisis. Reports blamed doubts over AI spending and valuations, plus limits on chip exports. A single strong day does not undo a month of losses, but it does show how quickly sentiment can change."
+    },
+    {
+      "title": "Alphabet Leads the Rebound",
+      "descr": "Alphabet jumped more than 7%, with Class A shares up 7.35%, making it one of the biggest gainers on the Dow. Reports linked the move to plans to bring more AI-powered features to its search products. The Philadelphia chip index rose 2.7%, led by Broadcom, which gained nearly 4%. AI infrastructure companies also bounced, with CoreWeave up almost 9%, Nebius up 6.6% and Sandisk up 5.2%. Nvidia rose 1.4% in choppy trading after falling more than 2% early in the day."
+    },
+    {
+      "title": "A Fed Rate Hike Is Fully Priced In",
+      "descr": "Interest rates remain the main worry in the background. Reuters reported that money markets now fully price in a quarter-point rate rise at the Federal Reserve's meeting next week, which is scheduled for December 8 and 9. The 10-year Treasury yield was about 4.95%, according to one report. Higher rates make borrowing more expensive and can pull money away from stocks into bonds, which is one reason growth and technology shares have swung so sharply."
+    },
+    {
+      "title": "Shoppers Spend Big, but Prices Weigh",
+      "descr": "The holiday shopping season offered a brighter note. Adobe said US shoppers spent about $13 billion online on Black Friday, up about 13% from a year earlier, and projected roughly $15 billion for Cyber Monday, up 6%. Consumer services stocks jumped about 4% on Monday, while consumer staples fell 1.6%. Strong spending is good news for retailers, but it can also keep inflation higher, which is why the Fed is watching closely."
+    },
+    {
+      "title": "What November Teaches Long-Term Investors",
+      "descr": "A month like November is a reminder of three simple ideas. First, a handful of big technology stocks now drive much of the market, so a fund that tracks the S&P 500 can fall sharply when they stumble. Second, markets can swing from a loss to a rally in a single day, which makes reacting to headlines costly. Third, spreading your money across different sectors, company sizes and types of investments can soften the blows. If you are unsure how this applies to you, a licensed financial adviser can help."
+    },
+    {
+      "title": "What to Watch Next for Investors",
+      "descr": "There are three things to keep an eye on this week. First, Tuesday's ISM manufacturing report and October job openings. Second, Friday's November jobs report, due December 4, which could change expectations for the Fed. Third, Nvidia's week in Washington, with its GTC conference running through Thursday and CEO Jensen Huang scheduled to meet lawmakers and appear before the Senate Banking Committee. Expect more big swings while uncertainty about rates and AI remains high."
+    }
+  ],
+  "author": {
+    "name": "David Thompson",
+    "role": "News Reporter",
+    "bio": "",
+    "image": "/images/authors/david-thompson.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "investing",
   "topic": "U.S. Stock Market & Hedge Funds",
   "slug": "berkshire-bending-spoons-ackman-trims-microsoft-13f-filings-dow-sinks-1100-points",
   "title": "Berkshire Buys Bending Spoons, Ackman Trims Microsoft as the Dow Sinks 1,100 Points",

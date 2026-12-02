@@ -1,6 +1,69 @@
 [
   {
   "category": "world",
+  "topic": "War, Elections and Diplomacy",
+  "slug": "kyiv-attack-spain-election-gaza-stabilization-force",
+  "title": "Kyiv Hit by Daytime Attack as Spain Votes Right and Gaza Force Nears",
+  "image": "/images/news-img/kyiv-attack-spain-election-gaza-stabilization-force.webp",
+  "date": "December 2, 2026",
+  "shortdescription": "A rare Russian daytime strike hits Kyiv, Spain's People's Party wins an election, Israel agrees to a limited Gaza force and Netanyahu is refused on Iran.",
+  "sub": [
+    {
+      "title": "Wars, Elections and Diplomacy Share the Headlines",
+      "descr": "It has been a busy start to December on the world stage. Russia hit Kyiv in a rare daytime attack while a nuclear plant in Ukraine runs on emergency power, Spain's voters have moved to the right, and Israel has agreed to a limited foreign force in Gaza while its leaders argue over Iran. Elsewhere, rebels are advancing in eastern Congo and the UN has warned that HIV funding is falling. Here is a plain-English guide to the biggest international stories right now."
+    },
+    {
+      "title": "Russia Strikes Kyiv in Broad Daylight",
+      "descr": "A rare daytime Russian attack on Kyiv on Monday, December 1, killed at least four people, according to reports carried by Democracy Now! and others. Authorities closed every bridge over the Dnipro River, which brought rush-hour traffic to a halt. The strike also damaged a power station, and at one hospital the emergency generator failed, though surgery reportedly continued in the dark. The previous day's Russian strikes killed five people and wounded dozens, and in Zaporizhzhia a 14-year-old girl was pulled alive from the rubble of her home after an airstrike that killed her mother."
+    },
+    {
+      "title": "Europe's Largest Nuclear Plant Runs on Diesel",
+      "descr": "The Zaporizhzhia nuclear power plant, Europe's largest with six reactors, has been running on backup diesel generators since November 25, according to the International Atomic Energy Agency. The IAEA says this is at least the 28th time the plant has lost power to its cooling systems. The head of Russia's state nuclear corporation has proposed a local ceasefire from Saturday, December 5, so engineers can repair a power line to the plant. No agreement has been reported, and the plant is under Russian control, so the proposal will need to be watched closely."
+    },
+    {
+      "title": "Netanyahu Asks to Strike Iran and Is Refused",
+      "descr": "The Associated Press reported, citing officials from two Middle Eastern countries, that Israeli Prime Minister Benjamin Netanyahu asked the United States this week for permission to attack Iran, and the Trump administration refused after weeks of him seeking a green light. CNN reported that Netanyahu also sought support from rival Gadi Eisenkot, who has been tasked with forming Israel's next government. Eisenkot said on Monday that talks on a unity government with Netanyahu's bloc had broken down. These reports rely on unnamed officials and have not been independently confirmed."
+    },
+    {
+      "title": "Israel Agrees to a Limited Gaza Stabilization Force",
+      "descr": "President Trump was briefed by his Board of Peace on the planned International Stabilization Force for Gaza, which includes figures such as Jared Kushner, Steve Witkoff and Tony Blair. Israel has approved a limited \"pilot\" deployment that could begin as soon as January, according to reports. An Israeli official said the first group of troops would come from Uganda and Morocco, while other reports name Albania and Kosovo as possible contributors. Meanwhile, the Israeli military killed at least five people in Gaza on Tuesday, according to reports, and the fragile ceasefire remains under strain."
+    },
+    {
+      "title": "Iran Widens Attacks on Gulf Shipping",
+      "descr": "Tensions around the Strait of Hormuz remain high. The Wall Street Journal reported that Iran is expanding its attacks on shipping to include tugboats that help move oil out of the Gulf, and Iran's Revolutionary Guards have threatened to break the US naval blockade. President Trump has said he is not seeking an agreement with Tehran. Oil markets are watching closely, because any lasting disruption in the strait can push up fuel prices around the world."
+    },
+    {
+      "title": "Spain Turns Right and Sweden Ends Its Deadlock",
+      "descr": "In Spain, the conservative People's Party won the election with 134 seats, and the far-right Vox party gained 19 seats to reach 52, together giving the two parties 186 of the 350 seats in parliament. Socialist leader Pedro Sánchez resigned as party leader after the defeat, and PP leader Alberto Núñez Feijóo is expected to become prime minister once coalition talks are finished. In Sweden, lawmakers reinstated Ulf Kristersson as prime minister, ending weeks of deadlock, though he leads a minority government that depends on the Sweden Democrats."
+    },
+    {
+      "title": "Cuba Faces a Fuel Crisis as the US Strikes Boats",
+      "descr": "In the Caribbean, the Pentagon said a US strike on a boat on Monday killed six people it called \"narco-terrorists\" without providing evidence the boat carried drugs. The Pentagon's figures put the death toll from these strikes at at least 246 since September 2025, and a UN human rights expert has said the strikes violate international law. In Cuba, the World Health Organization's Tedros Adhanom Ghebreyesus has called for the US fuel blockade to be lifted after meeting President Miguel Díaz-Canel, who says more than 100,000 people are on surgery waiting lists, including over 20,000 children. Spain's ABC newspaper has reported that the US military has studied airstrikes on Cuba, but the report has not been confirmed."
+    },
+    {
+      "title": "Rebels Advance in Eastern Congo and HIV Funding Falls",
+      "descr": "In eastern Congo, M23 rebels have seized the town of Luvungi in South Kivu after an overnight battle, according to reports. The town is about 65 kilometres from Uvira, and thousands of people have been displaced. On World AIDS Day, UNAIDS reported that HIV funding in low- and middle-income countries fell by more than $1 billion in 2025 and that nearly half a million fewer people received the HIV prevention drug PrEP. The agency says 32.1 million people living with HIV are on treatment, so continued funding is critical."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "There are three things to follow. First, whether Russia and Ukraine agree to the proposed ceasefire around Zaporizhzhia from December 5 and whether power is restored to the plant. Second, whether Eisenkot can form a government in Israel before his mandate runs out and how Washington handles Netanyahu's Iran request. Third, how Spain's coalition talks unfold and whether the fighting in eastern Congo spreads towards Uvira. With so much moving at once, expect the headlines to keep changing, and check the latest updates before you publish."
+    }
+  ],
+  "author": {
+    "name": "Aisha Patel",
+    "role": "Global Affairs Correspondent",
+    "bio": "",
+    "image": "/images/authors/aisha-patel.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "world",
   "topic": "Security, Climate and Trade",
   "slug": "russian-missiles-fall-in-poland-cop31-runs-into-overtime-apec-shenzhen-declaration",
   "title": "Russian Missiles Fall in Poland as COP31 Overruns and APEC Wraps Up",

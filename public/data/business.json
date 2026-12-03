@@ -93,6 +93,53 @@
     "medium": ""
   }
 },
+{
+  "category": "business",
+  "topic": "US Business",
+  "slug": "salesforce-snowflake-earnings-archer-boeing-deal",
+  "title": "Salesforce Falls, Snowflake Rises After Earnings; Archer Closes Deal",
+  "image": "/images/news-img/salesforce-snowflake-earnings-archer-boeing-deal.webp",
+  "date": "December 3, 2026",
+  "shortdescription": "Salesforce reported 13% revenue growth but shares fell about 10% after hours, while Snowflake climbed. Archer Aviation also closed its deal for three Boeing businesses.",
+  "sub": [
+    {
+      "title": "Salesforce Grows 13%, but Shares Drop After Hours",
+      "descr": "Salesforce reported fiscal third-quarter revenue of $11.6 billion on Wednesday, up 13% from a year earlier, and raised the midpoint of its full-year revenue forecast by $75 million, according to the live market blog from Stock Titan. Even so, the stock was down about 10% in after-hours trading at 6:04 p.m. Eastern, after closing the regular session down 1.09%. The source gave no explanation for the drop, and after-hours moves can change quickly once executives speak with analysts and investors."
+    },
+    {
+      "title": "Snowflake Rises on 45% Product Growth",
+      "descr": "Cloud data company Snowflake reported third-quarter product revenue of $1.68 billion, up 45%, and total revenue of $1.74 billion, up 43%, according to Stock Titan. Its shares were up about 7% after hours. For comparison, the company had guided for product revenue of $1.588 billion to $1.593 billion, according to a TipRanks earnings preview, so the result came in above its own forecast."
+    },
+    {
+      "title": "Archer Aviation Closes Its Deal for Three Boeing Businesses",
+      "descr": "Archer Aviation said it completed its acquisition of Boeing's Wisk, Insitu and SkyGrid businesses, according to a report by Finchannel that cites Archer's SEC filing, which gives December 1 as the legal closing date. Boeing received about 155.3 million Archer shares and became its largest shareholder, along with two warrants covering a combined 64.5 million shares. Archer said the defense business brings in more than $200 million in annual revenue, a figure the report says relies on estimates. Boeing agreed not to sell its shares for 12 months. The deal adds revenue but also dilutes existing shareholders."
+    },
+    {
+      "title": "Other Earnings Moves After the Bell",
+      "descr": "Stock Titan's blog listed several other after-hours reactions. Five Below rose about 7% after reporting sales up 25.4% and raising its outlook. American Eagle Outfitters fell about 10% after reporting revenue of $1.43 billion and giving a fourth-quarter operating income outlook of $195 million to $200 million. C3 AI dropped about 18% after it withdrew its full-year guidance. These figures come from a single source and may change as trading continues."
+    },
+    {
+      "title": "Where the Market Stood",
+      "descr": "In regular trading on Wednesday, the Dow was up about 0.7% in the Stock Titan blog's report, while the S&P 500 was roughly flat and the Nasdaq-100 fund was down about 0.6%. Chip stocks were weaker, with Nvidia down about 3%. A midday market report attributed part of the tech weakness to congressional scrutiny of advanced chip exports, citing Reuters."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "More earnings arrive today (Thursday, December 3). Kroger, Dollar General and Hormel are scheduled to report before the market opens, and Ulta Beauty after the close, according to one earnings calendar, which lists only estimates and no results yet. Investors will also watch how Salesforce and Snowflake trade at the open. This article is for general information and is not financial or investment advice."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Staff Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
   {
   "category": "business",
   "topic": "US Business News",

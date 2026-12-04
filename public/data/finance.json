@@ -1,6 +1,57 @@
 [
   {
   "category": "finance",
+  "topic": "Crypto and Cybersecurity Stocks",
+  "slug": "bitcoin-two-year-low-nsa-encryption-warning",
+  "title": "Bitcoin Falls to 2-Year Low on NSA Warning as Cyber Stocks Surge",
+  "image": "/images/news-img/bitcoin-two-year-low-nsa-encryption-warning.webp",
+  "date": "December 4, 2026",
+  "shortdescription": "Bitcoin dropped to about $51,000, its lowest level in over two years, after the NSA warned that AI discoveries could threaten some encryption. Cybersecurity stocks jumped, and the S&P 500 and Nasdaq edged higher.",
+  "sub": [
+    {
+      "title": "Bitcoin Drops to a Two-Year Low",
+      "descr": "Bitcoin fell from above $59,000 on Wednesday to about $51,000 on Thursday, December 3, its lowest level in more than two years, according to CBS News citing CoinDesk data. It recovered to above $54,000 later in the morning, and Euronews reported it near $51,600, down roughly 12% in 24 hours. Euronews also said November was bitcoin's worst month since June 2022 and that traders were betting on a Fed rate hike in December. Ether fell about 7% to around $1,545, according to Euronews."
+    },
+    {
+      "title": "What the NSA Said",
+      "descr": "On Wednesday, December 2, the National Security Agency said AI companies had told it about recent discoveries that could pose \"a significant threat to cryptographic systems protecting sensitive information\" when combined with advances in quantum computing, according to CBS News. The agency urged operators of national security systems to accelerate their move to post-quantum cryptography and warned that adversaries are already collecting encrypted data to decrypt later. Officials have not publicly identified the discoveries or the methods involved."
+    },
+    {
+      "title": "Agencies Say the Threat Is Not Immediate",
+      "descr": "A joint statement from the NSA, the Cybersecurity and Infrastructure Security Agency (CISA) and the White House's Office of the National Cyber Director said the advances \"do not present an immediate and widespread threat\" to current cryptography, according to CBS News and Euronews. CoinDesk reports there is no public evidence the findings can be used to steal bitcoin or ether, and that the advisory does not say whether the curve bitcoin relies on is affected. Experts differ. Blockstream CEO Adam Back said the advisory shows nothing new, while cryptography engineer Filippo Valsorda read it as a sign that widely used elliptic-curve systems may be weaker than expected, according to CoinDesk."
+    },
+    {
+      "title": "Crypto Stocks Take a Hit",
+      "descr": "Crypto-linked shares fell sharply. Coinbase dropped about 9.8% to 9.9%, Strategy fell between 14.7% and 15.5%, and the iShares Bitcoin Trust fell about 12%, according to CBS News and Stock Titan. Euronews, citing CoinGlass, reported more than $1 billion in leveraged long positions were liquidated within four hours on Thursday morning. Ben Emon of Fed Watch Advisors said bitcoin is \"not at immediate risk\" but that investors may be pricing in the longer-term cost of protocol upgrades."
+    },
+    {
+      "title": "Cybersecurity Stocks Surge",
+      "descr": "Cybersecurity companies rallied as investors bet on higher spending to upgrade encryption. According to Stock Titan's close report, SailPoint rose 17.65%, Rubrik 16.40%, Zscaler 14.27%, Palo Alto Networks 14.17%, CrowdStrike 13.53% and Cloudflare 13.23%. Cloudflare CEO Matthew Prince wrote that \"the best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms,\" according to CBS News. The Motley Fool also reported that Cisco rose 7.51% after a partnership announcement."
+    },
+    {
+      "title": "Stocks Close Mixed",
+      "descr": "The S&P 500 rose 0.06% to 7,405.98 and the Nasdaq Composite gained 0.34% to 24,773.02, while the Dow Jones Industrial Average fell 0.20% to 51,156.87, ending a seven-session winning streak, according to Stock Titan and STL.news. The S&P 500 had been down as much as 0.8% earlier in the day. Initial jobless claims fell to 181,000 for the week ended November 28, according to the same reports. The Motley Fool put the 10-year Treasury yield near 5.07%."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "The November jobs report is due this morning at 8:30 a.m. Eastern, with economists expecting about 86,000 to 90,000 new jobs. The Federal Reserve meets December 8-9, with a quarter-point rate hike widely expected. Watch whether regulators say more about the encryption warning and whether bitcoin holds its recent lows. Crypto prices can swing sharply, and this article is for general information and is not financial or investment advice."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Finance Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "finance",
   "topic": "AI Sell-Off and Rebound",
   "slug": "wall-street-rebounds-after-ai-rout-nvidia-reinstates-huang-crowdstrike-zscaler-fed-cook-warning",
   "title": "Wall Street Rebounds After AI Rout as Nvidia Reinstates Huang",

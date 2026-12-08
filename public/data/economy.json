@@ -1,6 +1,53 @@
 [
   {
   "category": "economy",
+  "topic": "Jobs, Inflation and the Fed",
+  "slug": "us-lost-6000-jobs-november-fed-rate-hike-wednesday",
+  "title": "US Lost 6,000 Jobs in November as Fed Eyes Wednesday Rate Hike",
+  "image": "/images/news-img/us-lost-6000-jobs-november-fed-rate-hike-wednesday.webp",
+  "date": "December 8, 2026",
+  "shortdescription": "US employers cut 6,000 jobs in November while unemployment slipped to 4.0%. All 93 economists in a Reuters poll still expect the Fed to raise rates by a quarter point on Wednesday, and mortgage rates sit at 7.21%.",
+  "sub": [
+    {
+      "title": "A surprise job loss, but a lower jobless rate",
+      "descr": "The US economy ended its latest jobs report on an odd note. Employers cut 6,000 jobs in November, yet the unemployment rate fell to 4.0%. With inflation still far above target, the Federal Reserve is expected to raise interest rates this week anyway. Here is a plain-English guide to the latest US economy news, what it means for borrowers and what to watch next."
+    },
+    {
+      "title": "Payrolls Fall by 6,000 in November",
+      "descr": "The Bureau of Labor Statistics said on Friday, December 4, that nonfarm payrolls were \"essentially unchanged in November (-6,000).\" Economists polled by Reuters had expected a gain of about 90,000. Health care added 17,000 jobs and manufacturing added 13,000, while transportation and warehousing lost 13,000, retail lost 6,000 and financial activities lost 5,000, according to StockAnalysis. Revisions took 78,000 jobs out of the September and October totals combined. October is now +144,000, down from +165,000, and September is +3,000, down from +60,000."
+    },
+    {
+      "title": "Unemployment Falls to 4.0%, but the Workforce Shrank",
+      "descr": "The unemployment rate fell to 4.0% from 4.1% in October, and from 4.5% a year earlier. Reuters attributed the drop to a smaller workforce rather than a burst of hiring. StockAnalysis reported that the labor force shrank by 178,000 in the household survey, and the BLS put labor force participation at 61.8%, down from 61.9%. Average hourly earnings rose 0.2% to $38.10, a 3.0% gain over 12 months. Reuters described the labor market as \"not rapidly deteriorating,\" and noted that the number of jobs needed each month to keep unemployment steady is now estimated to be far lower than it was in 2024."
+    },
+    {
+      "title": "The Fed Is Still Expected to Raise Rates Wednesday",
+      "descr": "The Fed meets December 8 to 9, with its decision due at 2 p.m. ET on Wednesday, December 9, followed by a press conference from Chair Kevin Warsh. All 93 economists in a Reuters poll taken November 30 to December 2 expect a quarter-point hike, which would lift the target range from 3.75%-4.00% to 4.00%-4.25%. Fifty-two of them expect at least one more increase after December, most by the end of March. Fed Governor Christopher Waller told CNBC that inflation is \"heading in the wrong direction,\" and said the Fed should either move by half a point or signal a faster pace for 2027. KPMG's Ben Shoesmith told AFP that a half-point move is on the table, but that a quarter point is most likely. The Fed's preferred inflation gauge, the PCE price index, was up 3.8% from a year earlier in October, with core PCE at 3.3%. The Fed will also publish new economic projections, which will show whether officials expect more hikes next year."
+    },
+    {
+      "title": "Mortgage Rates Hold at 7.21% as Forecasts Stay High",
+      "descr": "For homebuyers, the Fed's move matters less directly than expectations for where rates go next. Freddie Mac's weekly average for a 30-year fixed mortgage was 7.21% on Thursday, December 3, unchanged from the week before, according to the Deseret News. Freddie Mac said rates \"have remained within a narrow range in recent weeks.\" Looking ahead, Redfin expects a 7.1% average for 2027, which it says would be the highest annual average since 2000, while Realtor.com expects 6.9%. A hike would lift the prime rate from 7.00% to about 7.25%, which raises costs on credit cards and other variable-rate debt, according to Latin Times."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Watch four things this week. On Tuesday, December 8, the trade deficit, revised third-quarter productivity and the NFIB small business survey are due. On Wednesday, December 9, the Fed decision, the new projections and any dissents. In October, Governor Lisa Cook and Cleveland Fed President Beth Hammack dissented in favor of a second hike. On Thursday, December 10, November consumer prices are due at 8:30 a.m. ET, and economists surveyed by the Wall Street Journal expect headline prices to fall 0.1% on the month, with core up 0.2% to 0.3% depending on the survey. Jobless claims are due the same morning. If you carry variable-rate debt, compare offers before the decision. This is general information, not financial advice. Check the latest figures before you publish."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Staff Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "economy",
   "topic": "Growth, Jobs and Confidence",
   "slug": "us-gdp-revised-up-4-3-percent-jobless-claims-189000-consumer-confidence-103-beige-book-eight-districts",
   "title": "US Economy Grew 4.3% in Q3 as Jobless Claims Drop and Confidence Jumps",

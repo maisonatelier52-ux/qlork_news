@@ -2,6 +2,53 @@
   {
   "category": "stock-market",
   "topic": "Stock Market",
+  "slug": "tesla-spacex-merger-ends-stocks-rebound-before-fed",
+  "title": "Tesla Drops 10% as SpaceX Talks End; Stocks Rebound Before Fed",
+  "image": "/images/news-img/tesla-spacex-merger-ends-stocks-rebound-before-fed.webp",
+  "date": "December 9, 2026",
+  "shortdescription": "Tesla fell 10.4% on Monday after merger talks with SpaceX collapsed, and Nvidia kept sliding. On Tuesday the Dow rose 0.6% and the Nasdaq 0.8% as Microsoft jumped 4%, with Wall Street waiting for Wednesday's Fed decision.",
+  "sub": [
+    {
+      "title": "Wall Street Waits for the Fed After a Choppy Start to the Week",
+      "descr": "US stocks swung sharply at the start of the week. Monday brought a broad selloff led by Tesla and Nvidia, and Tuesday brought a rebound led by technology. Investors are now watching the Federal Reserve, which is expected to raise interest rates on Wednesday. If you are trying to follow the latest US stock market news, here is a plain-English look at what moved, why it matters for your investments and what could move prices next."
+    },
+    {
+      "title": "Tesla Falls 10% as SpaceX Merger Talks End",
+      "descr": "Tesla and SpaceX ended months of merger talks on Monday, December 7. Tesla's 8-K filing said the companies' special committees \"were unable to reach agreement\" on terms including valuation, according to TechTimes. Tesla dissolved its committee, and SpaceX said it will keep pursuing its stand-alone strategy. Tesla shares closed at about $368, down 10.4% on nearly double their usual volume, while SpaceX fell about 2.9%, according to The Motley Fool and TradingKey. Yorkville's Dan Ives said \"Price was always the issue.\" On Tuesday, Tesla slipped about another 0.9% to roughly $364.70."
+    },
+    {
+      "title": "Monday: Major Indexes Close Lower",
+      "descr": "The S&P 500 fell about 1% to 7,222.54, the Nasdaq Composite dropped 1.49% to 23,826.04, and the Dow Jones Industrial Average lost 0.67% to 50,420.61, according to TradingKey. Nvidia fell 5.72% for its fourth straight daily decline, as questions about its internal financial controls weighed on AI and memory-chip stocks, per the same report. Nvidia told the SEC last Friday that it needed more time to file its quarterly report. One market summary put the new deadline on Wednesday, December 9, so check Nvidia's filings for the exact date."
+    },
+    {
+      "title": "Tuesday: Tech Leads a Rebound",
+      "descr": "Stocks recovered on Tuesday. The Dow rose 318.19 points, or 0.63%, to 50,738.80, the S&P 500 gained 0.48% to 7,257.08 and the Nasdaq Composite climbed 0.84% to 24,026.11, according to market data compiled by Vista Global and Beinsure. The Russell 2000 of smaller companies slipped 0.32%. Microsoft jumped about 4% to $476.88. The Motley Fool linked the gain to Microsoft proposing an AI safety framework to Congress, but that is one outlet's explanation. Cybersecurity and software stocks were strong, with CrowdStrike up roughly 5%, and Fortinet and Cisco also gained. Nvidia slipped about 0.8%, while the Philadelphia Semiconductor Index fell 0.7%."
+    },
+    {
+      "title": "Other Movers, Yields and Oil",
+      "descr": "AutoZone fell about 6.7% even after an earnings beat, as investors reassessed its growth outlook, according to The Motley Fool. Homebuilder Toll Brothers fell after missing fourth-quarter estimates and guiding first-quarter deliveries below expectations, and RV maker Thor Industries slid on a weak outlook, according to Vista Global. The 10-year Treasury yield held near 5.0%, with readings between 5.00% and 5.03% depending on the source. Crude oil settled around $82 a barrel, with WTI up about 0.9% on Gulf tensions, per Eurasia Business News."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Watch four things. First, the Fed's decision at 2 p.m. ET on Wednesday, December 9. All 93 economists in a Reuters poll expect a quarter-point hike to 4.00%-4.25%, so investors will focus on the Fed's new projections for 2027 and on Chair Kevin Warsh's press conference. Second, Nvidia's delayed quarterly filing. Third, November consumer prices, due Thursday, December 10 at 8:30 a.m. ET. Fourth, the December 11 federal funding deadline, which analysts have flagged as a possible source of volatility. If you invest, expect more big swings, avoid reacting to every headline and think about spreading your money across different sectors. This article is for information only and is not investment advice. Check the latest figures before you publish."
+    }
+  ],
+  "author": {
+    "name": "David Thompson",
+    "role": "News Reporter",
+    "bio": "",
+    "image": "/images/authors/david-thompson.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "stock-market",
+  "topic": "Stock Market",
   "slug": "dow-gains-592-points-black-friday-half-day-chip-stocks-rebound-sp500-7297-vix-falls",
   "title": "Dow Gains 592 Points in Half-Day Trade as Chip Stocks Bounce Back",
   "image": "/images/news-img/dow-gains-592-points-black-friday-half-day-chip-stocks-rebound-sp500-7297-vix-falls.webp",

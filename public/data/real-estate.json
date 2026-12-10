@@ -1,6 +1,57 @@
 [
   {
   "category": "real-estate",
+  "topic": "US Housing Market",
+  "slug": "home-sales-lowest-since-2010-fed-hike-mortgage-rates",
+  "title": "Home Sales Hit Lowest Pace Since 2010 as Fed Raises Rates Again",
+  "image": "/images/news-img/home-sales-lowest-since-2010-fed-hike-mortgage-rates.webp",
+  "date": "December 10, 2026",
+  "shortdescription": "Existing-home sales fell to a 3.49 million annual pace in November, the weakest since 2010, the same day the Fed raised rates a quarter point to 4%-4.25%. Mortgage rates are still above 7%.",
+  "sub": [
+    {
+      "title": "A weak housing market meets a higher Fed rate",
+      "descr": "The US housing market got two pieces of difficult news on the same day. Home sales fell to their lowest pace in more than 15 years, and the Federal Reserve raised interest rates again. Mortgage rates are still above 7%, so buyers are staying on the sidelines. If you are trying to follow the latest US real estate news, here is a plain-English look at the numbers, what they mean for buyers and sellers and what to watch next."
+    },
+    {
+      "title": "Existing-Home Sales Drop to a 3.49 Million Pace",
+      "descr": "The National Association of Realtors reported that existing-home sales fell 6.2% in November to a seasonally adjusted annual pace of 3.49 million, according to Inman and Mortgage Professional America. That is down 14.7% from a year earlier and the weakest pace since July 2010. Sales fell from a year earlier in every region, with the West down 21.3%, the South 15%, the Midwest 11.3% and the Northeast 10%. Inventory was about 1.5 million homes, a 5.2-month supply, up from 4.2 months a year ago. Inman reported the national median price at $409,400, down 0.1% from a year earlier, the second straight annual decline. That price figure comes from one outlet, so check it against the NAR release."
+    },
+    {
+      "title": "The Fed Raises Rates a Quarter Point to 4%-4.25%",
+      "descr": "On Wednesday, December 9, the Federal Reserve raised its benchmark rate by a quarter point to a range of 4% to 4.25%, with a unanimous 12-0 vote, according to Inman, RealtyWire and Home Textiles Today. It is the second hike this year, after September, following a pause in October. The Fed's statement said \"Inflation remains elevated.\" Officials' median projection puts the rate at 4.6% at the end of 2027, up from 4.1% in September, which would imply two more quarter-point hikes. The next meeting is January 26 to 27."
+    },
+    {
+      "title": "What the Hike Means for Mortgage Rates",
+      "descr": "Most mortgage rates follow longer-term Treasury yields, not the Fed's overnight rate, so a widely expected hike has little direct effect. NAR chief economist Lawrence Yun said, \"The Fed's rate increase today was expected and hence mostly already priced into the mortgage rates.\" The Mortgage Bankers Association's Mike Fratantoni said longer-term rates \"are not likely to move much with today's news,\" and the MBA expects 30-year rates to stay above 7% in 2027. Freddie Mac's weekly average was 7.21% on December 3, up from 6.19% a year earlier, according to the Associated Press as cited by Home Textiles Today. Mortgage News Daily put its daily average at 7.33% on Wednesday afternoon. RealtyWire estimates that on a $400,000 loan, the payment at 7.21% is about $3,250 a year higher than at 6.19%. Rates on home equity lines, adjustable-rate mortgages after their fixed periods and construction loans can move more directly with the Fed."
+    },
+    {
+      "title": "Warsh Says Housing Is Suffering",
+      "descr": "At his news conference, Fed Chair Kevin Warsh acknowledged the strain on buyers. \"We understand the housing market is suffering more than these other asset markets,\" he said, according to Real Estate News, and he added, \"I also don't want to sound like I don't understand this. I do.\" Warsh said the best way the Fed can help housing is by bringing inflation down. Realtor.com chief economist Danielle Hale said home sales are \"likely to remain relatively low for the rest of 2026.\" She said mortgage rates peaked at 7.4% in October."
+    },
+    {
+      "title": "Early-December Signs: Buyers Hold Back, Prices Soften",
+      "descr": "Other recent data point the same way. The MBA's weekly survey for the week ending November 27 showed total mortgage applications down 3.6%, refinancing down 13% and seasonally adjusted purchase applications up 2%. Mortgage Professional America reported that purchase applications were 18% below a year earlier. Redfin's four-week data showed the median sale price down 0.7% from a year earlier, while inventory was up 2.3%. More supply and fewer sales are giving buyers more room to negotiate. Bright MLS chief economist Lisa Sturtevant said, \"Sellers need to set their asking price to reflect current, hyperlocal market conditions.\""
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Watch for Freddie Mac's next weekly rate survey, which is normally released on Thursdays, to see whether 30-year rates move from 7.21%. November consumer prices are due Thursday, December 10 at 8:30 a.m. ET and could move bond yields and mortgage rates. After that, watch the next reports on pending sales and new-home sales, and the Fed's January 26 to 27 meeting. If you are thinking of buying, compare offers from several lenders, ask sellers or builders about incentives and focus on a monthly payment you can comfortably afford rather than trying to time the market. This article is for information only and is not financial advice."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Staff Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "real-estate",
   "topic": "US Home Prices",
   "slug": "home-prices-rise-2-1-percent-trail-inflation-16th-month-case-shiller-mortgage-rate-7-21-percent-contract-signings-low",
   "title": "Home Prices Rise 2.1% but Trail Inflation for a 16th Straight Month",

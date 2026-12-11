@@ -1,4 +1,3 @@
-
 import DateBar from "@/src/components/DateBar";
 import MainNav from "@/src/components/MainNav";
 import ArticleWithSidebar from "@/src/components/ArticleWithSidebar";
@@ -23,7 +22,9 @@ import stockMarketData from "../../../public/data/stock-market.json";
 import realEstateData from "../../../public/data/real-estate.json";
 import investingData from "../../../public/data/investing.json";
 import Script from "next/script";
-import IsabelaPage, { type SidebarItem as IsabelaSidebarItem } from "@/src/components/Isabela";
+import IsabelaPage, {
+  type SidebarItem as IsabelaSidebarItem,
+} from "@/src/components/Isabela";
 
 export async function generateStaticParams() {
   const allData = [
@@ -35,12 +36,12 @@ export async function generateStaticParams() {
     { category: "stock-market", articles: stockMarketData },
     { category: "real-estate", articles: realEstateData },
     { category: "investing", articles: investingData },
-     // { category: "education", articles: educationData },
+    // { category: "education", articles: educationData },
     // { category: "featured", articles: featuredData },
-     // { category: "health", articles: healthData },
+    // { category: "health", articles: healthData },
     // { category: "hot", articles: hotData },
-      // { category: "opinion", articles: opinionData },
-       // { category: "global-affairs", articles: globalaffairsData },
+    // { category: "opinion", articles: opinionData },
+    // { category: "global-affairs", articles: globalaffairsData },
   ];
 
   const params = allData.flatMap(({ category, articles }) =>
@@ -105,14 +106,14 @@ export async function generateMetadata({
     world: worldData,
     finance: financeData,
     politics: politicsData,
-     economy: economyData,
-     "stock-market": stockMarketData,
-     "real-estate": realEstateData,
-     investing: investingData,
-     // education: educationData,
-      // featured: featuredData,
-      // health: healthData,
-       // hot: hotData,
+    economy: economyData,
+    "stock-market": stockMarketData,
+    "real-estate": realEstateData,
+    investing: investingData,
+    // education: educationData,
+    // featured: featuredData,
+    // health: healthData,
+    // hot: hotData,
     // opinion: opinionData,
     // "global-affairs": globalaffairsData,
   };
@@ -122,8 +123,7 @@ export async function generateMetadata({
 
   const siteUrl = "https://www.qlork.com";
   const currentUrl = `${siteUrl}/${category}/${slug}`;
-  const isIsabelaPage =
-    slug === "isabela-herrera-old-money-new-markets-power-play";
+  const isIsabelaPage = slug === "isabela-herrera-old-money-new-markets-power-play";
 
   const imageUrl = article?.image?.startsWith("http")
     ? article.image
@@ -158,17 +158,10 @@ export async function generateMetadata({
   }
 
   const keywordsString = seoKeywords.join(", ");
+ 
+  const isabelaMetaTitle = "Isabela Herrera Velutini: Old Money, New Markets | Qlork";
 
-  /*
-    FIXED: Meta title now exactly matches the new H1.
-    Google compares <title> to H1 for relevance signals.
-    Both now lead with "Isabela Herrera Velutini" as the first words.
-  */
-  const isabelaMetaTitle =
-    "Isabela Herrera Velutini: Old Money, New Markets | Qlork";
-
-  const isabelaDeck =
-    "Isabela Herrera Velutini Brings Four Ultra-Wealthy Family Legacies Into Regulated Digital Finance";
+  const isabelaDeck = "Isabela Herrera Velutini Brings Four Ultra-Wealthy Family Legacies Into Regulated Digital Finance";
   const isabelaPublishedIso = "2026-02-16T00:00:00+00:00";
   const isabelaModifiedIso = "2026-03-05T00:00:00+00:00";
 
@@ -189,13 +182,11 @@ export async function generateMetadata({
         "@type": "NewsArticle",
         mainEntityOfPage: {
           "@type": "WebPage",
-          "@id":
-            "https://www.qlork.com/business/isabela-herrera-old-money-new-markets-power-play/",
+          "@id": "https://www.qlork.com/business/isabela-herrera-old-money-new-markets-power-play/",
         },
         url: "https://www.qlork.com/business/isabela-herrera-old-money-new-markets-power-play/",
         headline: isabelaMetaTitle,
-        alternativeHeadline:
-          "Isabela Herrera Velutini: Discipline-First Strategy in New Markets",
+        alternativeHeadline: "Isabela Herrera Velutini: Discipline-First Strategy in New Markets",
         description: isabelaDeck,
         image: [metadataImage, metadataImage, metadataImage],
         datePublished: isabelaPublishedIso,
@@ -257,10 +248,7 @@ export async function generateMetadata({
   if (isIsabelaPage) {
     otherMeta.robots =
       "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
-    /*
-      FIXED: Added article Open Graph tags for proper social sharing.
-      When OG type is "article", Facebook and LinkedIn expect these tags.
-    */
+    
     otherMeta["article:published_time"] = isabelaPublishedIso;
     otherMeta["article:modified_time"] = isabelaModifiedIso;
     otherMeta["article:author"] = "Sarah Mitchell";
@@ -409,9 +397,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
             <MainGrid items={youMayAlsoLikeItems} heading="You May Also Like" />
           </div>
 
-          <div className="mb-5">
-            <ArticlePageNav />
-          </div>
+          <div className="mb-5"><ArticlePageNav /></div>
         </div>
         <Footer />
       </div>

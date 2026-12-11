@@ -31,13 +31,11 @@ import { sortByDate } from "@/src/utils/news";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.qlork.com"),
   title: "Qlork – Breaking News, Latest Headlines & In-Depth Stories",
-  description:
-    "Qlork delivers breaking news, the latest headlines, and in-depth stories on politics, business, technology, health, and global affairs.",
+  description: "Qlork delivers breaking news, the latest headlines, and in-depth stories on politics, business, technology, health, and global affairs.",
   alternates: { canonical: "https://www.qlork.com" },
   openGraph: {
     title: "Qlork – Breaking News, Latest Headlines & In-Depth Stories",
-    description:
-      "Qlork delivers breaking news, the latest headlines, and in-depth stories on politics, business, technology, health, and global affairs.",
+    description: "Qlork delivers breaking news, the latest headlines, and in-depth stories on politics, business, technology, health, and global affairs.",
     url: "https://www.qlork.com",
     siteName: "Qlork",
     type: "website",
@@ -54,8 +52,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Qlork – Breaking News, Latest Headlines & In-Depth Stories",
-    description:
-      "Qlork delivers breaking news, the latest headlines, and in-depth stories on politics, business, technology, health, and global affairs.",
+    description: "Qlork delivers breaking news, the latest headlines, and in-depth stories on politics, business, technology, health, and global affairs.",
     images: ["https://www.qlork.com/images/news-img/qlork-logo.webp"],
   },
   robots: { index: true, follow: true },
@@ -79,9 +76,9 @@ export default async function HomePage() {
     ...worldData,
     // ...globalaffairsData,
     ...economyData,
-  ...stockMarketData,
-  ...realEstateData,
-  ...investingData,
+    ...stockMarketData,
+    ...realEstateData,
+    ...investingData,
   ]);
 
   const PINNED_SLUG = "isabela-herrera-old-money-new-markets-power-play";
@@ -139,7 +136,19 @@ export default async function HomePage() {
               },
               {
                 "@type": "SiteNavigationElement",
-                name: ["Home","World","Business","Finance","Politics","Opinion","Health","Education","Global Affairs","Featured","Hot"],
+                name: [
+                  "Home",
+                  "World",
+                  "Business",
+                  "Finance",
+                  "Politics",
+                  "Opinion",
+                  "Health",
+                  "Education",
+                  "Global Affairs",
+                  "Featured",
+                  "Hot",
+                ],
                 url: [
                   "https://www.qlork.com/",
                   "https://www.qlork.com/world/",
@@ -163,68 +172,36 @@ export default async function HomePage() {
         <DateBar />
         <MainNav />
         <TrendingNews />
-
-        {/* ✅ Single H1 — static, sr-only, matches <title> keywords exactly.
-            HeroLead now uses <h2> so this is the only <h1> on the page. */}
-        <h1 className="sr-only">
-          Qlork – Breaking News, Latest Headlines &amp; In-Depth Stories
-        </h1>
-
-        {/* ✅ Title coherence: visible paragraph with "qlork" and "stories"
-            repeated naturally. Two sentences only — avoids adding
-            to the Text/HTML bloat while satisfying the keyword density check. */}
+       
+        <h1 className="sr-only">Qlork – Breaking News, Latest Headlines &amp; In-Depth Stories</h1>
+     
         <div className="max-w-360 mx-auto px-3 md:px-16 pt-3 pb-1">
-          <p className="text-[12px] text-gray-500 font-sen tracking-tight leading-tight">
-            Welcome to <strong>Qlork</strong> — breaking news, the latest
-            headlines, and in-depth stories on politics, business, technology,
-            health, and global affairs. Read Qlork stories updated around the
-            clock.
-          </p>
+          <p className="text-[12px] text-gray-500 font-sen tracking-tight leading-tight">Welcome to 
+            <strong>Qlork</strong> — breaking news, the latest headlines, and in-depth stories on politics, 
+            business, technology, health, and global affairs. Read Qlork stories updated around the clock.</p>
         </div>
 
-        <FeatureHomePart
-          hero={allArticles[0]}
-          sidebarItems={sidebarItems}
-          horizontalItems={allArticles.slice(6, 10)}
-        />
+        <FeatureHomePart hero={allArticles[0]} sidebarItems={sidebarItems} horizontalItems={allArticles.slice(6, 10)}/>
 
         <div className="max-w-360 mx-auto px-3 md:px-16 pb-12 border-t border-gray-200">
-          <MainGrid
-            items={allArticles.slice(10, 15)}
-            heading="Global Headlines"
-          />
+          <MainGrid items={allArticles.slice(10, 15)} heading="Global Headlines"/>
         </div>
-
-        {/* ✅ "stories" keyword reinforced in subheading copy */}
+       
         <div className="max-w-360 mx-auto px-3 md:px-16">
-          <div className="text-1xl md:text-1xl font-bold font-libre text-gray-900 mb-1">
-            Latest News &amp; Breaking Stories
-          </div>
-          <p className="text-[13px] text-gray-600 font-sen tracking-tight leading-tight">
-            Read the latest Qlork stories — real-time updates on politics,
-            business, technology, and health from our newsroom.
-          </p>
+          <div className="text-1xl md:text-1xl font-bold font-libre text-gray-900 mb-1">Latest News &amp; Breaking Stories</div>
+          <p className="text-[13px] text-gray-600 font-sen tracking-tight leading-tight">Read the latest Qlork 
+            stories — real-time updates on politics, business, technology, and health from our newsroom.</p>
         </div>
 
-        <HomeLandingPart
-          mainFeature={allArticles[15]}
-          sidebarItems={allArticles.slice(16, 22)}
-        />
+        <HomeLandingPart mainFeature={allArticles[15]} sidebarItems={allArticles.slice(16, 22)}/>
 
         <div className="max-w-360 mx-auto px-3 md:px-16 pt-5 md:pt-0">
-          <HorizontalLandingPart
-            article={allArticles[22]}
-            mainGridItems={allArticles.slice(23, 27)}
-            heading="In-Depth Analysis"
-          />
+          <HorizontalLandingPart article={allArticles[22]} mainGridItems={allArticles.slice(23, 27)} heading="In-Depth Analysis"/>
         </div>
 
         <Suspense fallback={<div className="h-64 animate-pulse bg-gray-100" />}>
           <div className="max-w-360 mx-auto px-3 md:px-16 pb-12">
-            <MainGridLazy
-              items={allArticles.slice(27, 31)}
-              heading="Editor's Choice"
-            />
+            <MainGridLazy items={allArticles.slice(27, 31)} heading="Editor's Choice"/>
           </div>
         </Suspense>
 
@@ -232,28 +209,13 @@ export default async function HomePage() {
 
         <Suspense fallback={<div className="h-96 animate-pulse bg-gray-100" />}>
           <div className="max-w-360 mx-auto px-3 md:px-16 pb-12 border-t border-gray-200">
-            {/* ✅ Text/HTML fix: was 31–35 (4 items), kept same — no change needed here */}
-            <OverlayArticleGrid
-              items={allArticles.slice(31, 35)}
-              heading="Recently Updated"
-            />
+            <OverlayArticleGrid items={allArticles.slice(31, 35)} heading="Recently Updated"/>
           </div>
         </Suspense>
 
         <Suspense fallback={<div className="h-64 animate-pulse bg-gray-100" />}>
           <div className="max-w-360 mx-auto px-3 md:px-16 pb-12 border-t border-gray-200">
-            {/*
-              ✅ Text/HTML ratio fix: was slice(35, 47) = 12 articles server-rendered.
-              Each article has a shortdescription — 12 × ~25 words = ~300 words
-              added to HTML weight on every page load.
-              Cut to slice(35, 39) = 4 articles server-rendered.
-              MainGridLast's "Show More" button loads the rest client-side
-              on demand, so no content is lost — just deferred.
-            */}
-            <MainGridLast
-              items={allArticles.slice(35, 39)}
-              heading="News Highlights"
-            />
+            <MainGridLast items={allArticles.slice(35, 39)} heading="News Highlights"/>
           </div>
         </Suspense>
 

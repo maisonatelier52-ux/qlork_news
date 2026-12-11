@@ -62,16 +62,12 @@ const allData: Record<string, NewsItem[]> = {
 const seoCategoryData: Record<string, { title: string; description: string }> =
   {
     business: {
-      title:
-        "Business News Today – Market Trends, Stock Updates & Expert Analysis",
-      description:
-        "Get the latest business news today, market trends, stock market updates, financial insights, and expert analysis on companies, startups, and the global economy.",
+      title: "Business News Today – Market Trends, Stock Updates & Expert Analysis",
+      description: "Get the latest business news today, market trends, stock market updates, financial insights, and expert analysis on companies, startups, and the global economy.",
     },
     world: {
-      title:
-        "World News Today – Breaking Stories, Global Events & International Updates",
-      description:
-        "Stay updated with world news today, breaking stories, international events, global politics, and in-depth analysis on major developments from around the world.",
+      title: "World News Today – Breaking Stories, Global Events & International Updates",
+      description: "Stay updated with world news today, breaking stories, international events, global politics, and in-depth analysis on major developments from around the world.",
     },
     // education: {
     //   title:
@@ -80,10 +76,8 @@ const seoCategoryData: Record<string, { title: string; description: string }> =
     //     "Get the latest education news today, school and university updates, academic trends, education policies, and expert insights on global learning and innovations.",
     // },
     finance: {
-      title:
-        "Finance News Today – Stock Market Updates, Economy Insights & Investment Trends",
-      description:
-        "Stay updated with finance news today, real-time stock market updates, economic insights, investment trends, and expert analysis on global financial markets.",
+      title: "Finance News Today – Stock Market Updates, Economy Insights & Investment Trends",
+      description: "Stay updated with finance news today, real-time stock market updates, economic insights, investment trends, and expert analysis on global financial markets.",
     },
     // featured: {
     //   title:
@@ -110,10 +104,8 @@ const seoCategoryData: Record<string, { title: string; description: string }> =
     //     "Read opinion news today, expert editorials, in-depth analysis, and commentary on current events, politics, business, finance, and global affairs.",
     // },
     politics: {
-      title:
-        "Politics News Today – Government Updates, Policy Changes & Election Coverage",
-      description:
-        "Get the latest politics news today, government updates, policy changes, election coverage, and expert commentary on national and international political developments.",
+      title: "Politics News Today – Government Updates, Policy Changes & Election Coverage",
+      description: "Get the latest politics news today, government updates, policy changes, election coverage, and expert commentary on national and international political developments.",
     },
     // "global-affairs": {
     //   title:
@@ -122,33 +114,24 @@ const seoCategoryData: Record<string, { title: string; description: string }> =
     //     "Stay updated with global affairs news today, international relations updates, diplomatic developments, and expert analysis on world politics and international policy.",
     // },
     economy: {
-      title:
-        "Economy News Today – Economic Trends, Inflation & Global Market Insights",
-      description:
-        "Stay updated with economy news today, inflation updates, GDP growth, economic trends, market insights, and expert analysis on global and local economies.",
+      title: "Economy News Today – Economic Trends, Inflation & Global Market Insights",
+      description: "Stay updated with economy news today, inflation updates, GDP growth, economic trends, market insights, and expert analysis on global and local economies.",
     },
     "stock-market": {
-      title:
-        "Stock Market News Today – Shares, Indices & Trading Updates",
-      description:
-        "Stay updated with stock market news today, live share market updates, index movements, trading insights, investment trends, and expert analysis on global markets.",
+      title: "Stock Market News Today – Shares, Indices & Trading Updates",
+      description: "Stay updated with stock market news today, live share market updates, index movements, trading insights, investment trends, and expert analysis on global markets.",
     },
     "real-estate": {
-        title:
-          "Real Estate News Today – Property Market, Housing Trends & Investment Insights",
-        description:
-          "Stay updated with real estate news today, property market trends, housing updates, commercial real estate insights, and expert analysis on global and local property investments.",
-      },
-      investing: {
-        title:
-          "Investing News Today – Markets, Stocks & Investment Strategies",
-        description:
-          "Stay updated with investing news today, stock market insights, portfolio strategies, investment trends, wealth management tips, and expert financial analysis.",
-      },
+      title: "Real Estate News Today – Property Market, Housing Trends & Investment Insights",
+      description: "Stay updated with real estate news today, property market trends, housing updates, commercial real estate insights, and expert analysis on global and local property investments.",
+    },
+    investing: {
+      title: "Investing News Today – Markets, Stocks & Investment Strategies",
+      description: "Stay updated with investing news today, stock market insights, portfolio strategies, investment trends, wealth management tips, and expert financial analysis.",
+    },
   };
 
-const capitalize = (s: string) =>
-  s.charAt(0).toUpperCase() + s.slice(1);
+const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export async function generateStaticParams() {
   return Object.keys(allData).map((category) => ({ category }));
@@ -180,8 +163,7 @@ export async function generateMetadata({
       ? firstArticle.image
       : `${siteUrl}${firstArticle.image}`
     : `${siteUrl}/images/news-img/qlork-logo.webp`;
-
-  // CollectionPage schema — no shortdescription to keep payload small
+  
   const collectionPageLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -207,8 +189,7 @@ export async function generateMetadata({
       datePublished: article.date,
     })),
   };
-
-  // BreadcrumbList schema
+ 
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -260,12 +241,7 @@ export async function generateMetadata({
         "max-snippet": -1,
       },
     },
-    /*
-      "script:ld+json" is the special key Next.js App Router recognises
-      to emit a <script type="application/ld+json"> tag inside <head>.
-      This is the most reliable way to ensure crawlers see the schema
-      in the raw HTML — no client-side hydration required.
-    */
+    
     other: {
       "script:ld+json": JSON.stringify(collectionPageLd),
       "script:ld+json:breadcrumb": JSON.stringify(breadcrumbLd),
@@ -288,11 +264,7 @@ export default async function CategoryPage({
     .slice(0, 4);
 
   const categoryLabel = capitalize(data[0].category);
-
-  /*
-    Keep promo.body SHORT — every character here ends up in the rendered HTML.
-    A long paragraph here was the primary cause of the high Text/HTML ratio.
-  */
+  
   const promo: CategoryLandingPromo = {
     title: `${categoryLabel} News Coverage`,
     body: `Stay informed with the latest ${data[0].category} news, expert analysis, and breaking stories. Accurate, independent reporting on the trends and developments shaping the ${data[0].category} landscape.`,

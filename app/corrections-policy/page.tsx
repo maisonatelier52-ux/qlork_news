@@ -7,8 +7,7 @@ import TrendingNews from "@/src/components/TrendingNews";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.qlork.com"),
   title: "Corrections Policy | Qlork",
-  description:
-    "Read Qlork's Corrections Policy. We are committed to transparency — when we get something wrong, we fix it promptly and openly.",
+  description: "Read Qlork's Corrections Policy. We are committed to transparency — when we get something wrong, we fix it promptly and openly.",
   keywords: [
     "corrections policy",
     "qlork corrections",
@@ -20,8 +19,7 @@ export const metadata: Metadata = {
   ].join(", "),
   openGraph: {
     title: "Corrections Policy | Qlork",
-    description:
-      "Read Qlork's Corrections Policy. When we get something wrong, we fix it promptly and openly.",
+    description: "Read Qlork's Corrections Policy. When we get something wrong, we fix it promptly and openly.",
     url: "https://www.qlork.com/corrections-policy",
     siteName: "Qlork",
     type: "website",
@@ -60,16 +58,25 @@ const jsonLd = {
       "@id": "https://www.qlork.com/corrections-policy",
       url: "https://www.qlork.com/corrections-policy",
       name: "Corrections Policy | Qlork",
-      description:
-        "Read Qlork's Corrections Policy. We are committed to transparency — when we get something wrong, we fix it promptly and openly.",
+      description: "Read Qlork's Corrections Policy. We are committed to transparency — when we get something wrong, we fix it promptly and openly.",
       inLanguage: "en-US",
       isPartOf: { "@id": "https://www.qlork.com/#website" },
       dateModified: "2025-05-01",
       breadcrumb: {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://www.qlork.com" },
-          { "@type": "ListItem", position: 2, name: "Corrections Policy", item: "https://www.qlork.com/corrections-policy" },
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://www.qlork.com",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Corrections Policy",
+            item: "https://www.qlork.com/corrections-policy",
+          },
         ],
       },
     },
@@ -107,23 +114,19 @@ const jsonLd = {
 const correctionTypes = [
   {
     label: "Factual Error",
-    description:
-      "Incorrect names, dates, figures, or statements of fact. Corrected immediately with a visible note appended to the article.",
+    description: "Incorrect names, dates, figures, or statements of fact. Corrected immediately with a visible note appended to the article.",
   },
   {
     label: "Clarification",
-    description:
-      "Language that was technically accurate but misleading in context. A clarification note is added explaining the update.",
+    description: "Language that was technically accurate but misleading in context. A clarification note is added explaining the update.",
   },
   {
     label: "Retraction",
-    description:
-      "Significant errors that undermine the article's core premise. The article is withdrawn and a retraction notice published in its place.",
+    description: "Significant errors that undermine the article's core premise. The article is withdrawn and a retraction notice published in its place.",
   },
   {
     label: "Update",
-    description:
-      "New information that changes the context of a story. An editor's note is appended with the date and nature of the update.",
+    description: "New information that changes the context of a story. An editor's note is appended with the date and nature of the update.",
   },
 ];
 
@@ -131,24 +134,19 @@ const sections = [
   {
     title: "1. Our Commitment to Accuracy",
     content: (
-      <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">
-        Qlork is committed to publishing accurate, verified journalism. We
-        recognise, however, that errors can occur. When they do, we believe the
-        only appropriate response is swift, transparent correction. Qlork does
-        not silently edit published articles. Every material change to a
-        published piece is acknowledged openly so our readers can trust what
-        they read — including our mistakes.
-      </p>
+      <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">Qlork is committed to 
+      publishing accurate, verified journalism. We recognise, however, that errors can occur. When they do, we 
+      believe the only appropriate response is swift, transparent correction. Qlork does not silently edit 
+      published articles. Every material change to a published piece is acknowledged openly so our readers can 
+      trust what they read — including our mistakes.</p>
     ),
   },
   {
     title: "2. How We Handle Corrections",
     content: (
       <>
-        <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed mb-4">
-          When an error is identified — whether by a reader, a source, or our
-          own staff — Qlork follows a consistent corrections process:
-        </p>
+        <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed mb-4">When an error is 
+          identified — whether by a reader, a source, or ourown staff — Qlork follows a consistent corrections process:</p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">
           <li>The error is reported to the section editor responsible for the article</li>
           <li>The editor assesses the nature and severity of the error within one hour of notification</li>
@@ -175,10 +173,8 @@ const sections = [
     title: "4. Correction Labels",
     content: (
       <>
-        <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed mb-4">
-          All corrections are appended to the affected article in a clearly visible
-          label. The label includes:
-        </p>
+        <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed mb-4">All corrections are 
+          appended to the affected article in a clearly visible label. The label includes:</p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">
           <li>The date and time the correction was published</li>
           <li>A description of what was incorrect</li>
@@ -191,47 +187,36 @@ const sections = [
   {
     title: "5. Social Media and Syndicated Content",
     content: (
-      <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">
-        When a corrected article has been shared on Qlork's social media channels,
-        we will post a follow-up noting the correction. For syndicated content
-        distributed to partner outlets, Qlork notifies the syndication partner
-        promptly so the correction can be applied upstream. We cannot always
-        guarantee corrections are reflected in third-party publications, but we
-        make every effort to ensure they are.
-      </p>
+      <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">When a corrected article 
+      has been shared on Qlork's social media channels, we will post a follow-up noting the correction. For 
+      syndicated content distributed to partner outlets, Qlork notifies the syndication partner promptly so the 
+      correction can be applied upstream. We cannot always guarantee corrections are reflected in third-party 
+      publications, but we make every effort to ensure they are.</p>
     ),
   },
   {
     title: "6. Reader-Submitted Corrections",
     content: (
-      <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">
-        Qlork welcomes and takes seriously all correction requests from our readers.
-        If you believe something we have published is factually incorrect, please
-        contact us at{" "}
-        {/* ✅ Fix: title attribute added */}
-        <a
-          href="mailto:corrections@qlork.com"
-          title="Email Qlork Corrections Team"
+      <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">Qlork welcomes and takes 
+      seriously all correction requests from our readers. If you believe something we have published is factually
+      incorrect, please contact us at {/* ✅ Fix: title attribute added */}
+        <a href="mailto:corrections@qlork.com" title="Email Qlork Corrections Team"
           className="text-gray-900 font-medium underline underline-offset-2 hover:text-gray-600 transition-colors"
         >
           corrections@qlork.com
         </a>{" "}
-        with the article URL, the specific error, and any supporting evidence.
-        Every submission is reviewed by a senior editor. We will acknowledge your
-        report and inform you of the outcome.
+        with the article URL, the specific error, and any supporting evidence. Every submission is reviewed by a 
+        senior editor. We will acknowledge your report and inform you of the outcome.
       </p>
     ),
   },
   {
     title: "7. Disputes",
     content: (
-      <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">
-        If a correction request is reviewed and the Qlork editorial team determines
-        the original reporting was accurate, we will explain our reasoning to the
-        person who raised the concern. We are always open to re-examining our
-        conclusions if new evidence is presented. Persistent disputes may be
-        escalated to the Editor-in-Chief for a final decision.
-      </p>
+      <p className="text-gray-700 text-[15px] font-sen tracking-tight leading-relaxed">If a correction request is 
+      reviewed and the Qlork editorial team determines the original reporting was accurate, we will explain our
+      reasoning to the person who raised the concern. We are always open to re-examining our conclusions if new 
+      evidence is presented. Persistent disputes may be escalated to the Editor-in-Chief for a final decision.</p>
     ),
   },
 ];
@@ -239,11 +224,7 @@ const sections = [
 export default function CorrectionsPage() {
   return (
     <>
-      {/* ✅ Fix: inline <script> — crawlers parse synchronously */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}/>
 
       <div className="bg-white min-h-screen">
         <DateBar />
@@ -257,29 +238,22 @@ export default function CorrectionsPage() {
             </h1>
             <div className="w-20 h-1 bg-gray-900 mx-auto mb-6" />
             <p className="text-[15px] font-sen tracking-tight leading-tight text-gray-600 max-w-2xl mx-auto">
-              Qlork's corrections policy: when we get something wrong, we fix
-              it quickly, openly, and without excuses.
-            </p>
+              Qlork's corrections policy: when we get something wrong, we fix it quickly, openly, and without excuses.</p>
           </div>
 
           <div className="space-y-10">
             <div className="bg-orange-50 border border-orange-200 rounded-2xl p-8">
               <p className="text-gray-700 text-[12px] md:text-[15px] font-sen tracking-tight leading-relaxed">
-                Transparency is a cornerstone of responsible journalism. Qlork
-                does not hide errors — we acknowledge them, correct them, and
-                learn from them. This corrections policy explains exactly how
-                Qlork handles mistakes in our published work.
-              </p>
+                Transparency is a cornerstone of responsible journalism. Qlork does not hide errors — we acknowledge 
+                them, correct them, and learn from them. This corrections policy explains exactly how
+                Qlork handles mistakes in our published work.</p>
             </div>
 
             <div className="pb-12 border-b border-gray-200">
               <h2 className="sr-only">Types of Corrections</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {correctionTypes.map((type) => (
-                  <div
-                    key={type.label}
-                    className="border border-gray-200 rounded-2xl p-6 hover:border-gray-400 transition-colors duration-200"
-                  >
+                  <div key={type.label} className="border border-gray-200 rounded-2xl p-6 hover:border-gray-400 transition-colors duration-200">
                     <h3 className="text-[16px] font-libre font-semibold text-gray-900 mb-2">
                       {type.label}
                     </h3>
@@ -292,7 +266,7 @@ export default function CorrectionsPage() {
             </div>
 
             {sections.map((section, idx) => (
-              <div key={idx} className="border border-gray-200 rounded-2xl p-8 space-y-4">
+              <div key={idx} className="border border-gray-200 rounded-2xl p-8 space-y-4" >
                 <h2 className="text-[15px] md:text-[20px] font-semibold font-libre text-gray-900 flex items-center gap-3">
                   <span className="w-1.5 h-6 bg-gray-900 rounded flex-shrink-0" />
                   {section.title}
@@ -314,10 +288,7 @@ export default function CorrectionsPage() {
                   <span>
                     <strong className="font-medium text-gray-900">Email:</strong>{" "}
                     Send correction requests to{" "}
-                    {/* ✅ Fix: title attribute added */}
-                    <a
-                      href="mailto:corrections@qlork.com"
-                      title="Email Qlork Corrections Team"
+                    <a href="mailto:corrections@qlork.com" title="Email Qlork Corrections Team"
                       className="text-gray-900 underline underline-offset-2 hover:text-gray-600"
                     >
                       corrections@qlork.com

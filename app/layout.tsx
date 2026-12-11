@@ -52,8 +52,7 @@ export const metadata: Metadata = {
 
   title: "Qlork – Breaking News, Latest Headlines & In-Depth Stories",
 
-  description:
-    "Stay updated with Qlork for breaking news, real-time updates, in-depth analysis, and top stories in business, politics, entertainment, and global trends.",
+  description: "Stay updated with Qlork for breaking news, real-time updates, in-depth analysis, and top stories in business, politics, entertainment, and global trends.",
 
   keywords: [
     "Isabela Herrera Velutini",
@@ -110,8 +109,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title: "Qlork – Breaking News, Latest Headlines & In-Depth Coverage",
-    description:
-      "Stay informed with Qlork – get breaking news, real-time updates, expert analysis, trending stories, and in-depth coverage across politics, business, technology, and entertainment.",
+    description: "Stay informed with Qlork – get breaking news, real-time updates, expert analysis, trending stories, and in-depth coverage across politics, business, technology, and entertainment.",
     url: "https://www.qlork.com",
     siteName: "qlork",
     images: [
@@ -135,8 +133,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Qlork – Real-Time News, Top Stories & Expert Analysis",
-    description:
-      "Qlork delivers real-time news, top stories, trending topics, and expert analysis across business, politics, technology, and entertainment. Stay updated instantly!",
+    description: "Qlork delivers real-time news, top stories, trending topics, and expert analysis across business, politics, technology, and entertainment. Stay updated instantly!",
     images: ["https://www.qlork.com/images/news-img/qlork-logo.webp"],
   },
 
@@ -165,47 +162,24 @@ export default function RootLayout({
     <html lang="en">
       <head>
         {/* Google Search Console Verification */}
-        <meta
-          name="google-site-verification"
-          content="vTTzKvJIuEg1i9GcVMddL__BcKhks30XqhB6QpD6pak"
-        />
-
-        <meta
-          name="google-site-verification"
-          content="sK8Q6w8SVqAYdks__wpGmAegXWW-QtGVB8_gtd8ywFc"
-        />
-
+        <meta name="google-site-verification" content="vTTzKvJIuEg1i9GcVMddL__BcKhks30XqhB6QpD6pak"/>
+        <meta name="google-site-verification" content="sK8Q6w8SVqAYdks__wpGmAegXWW-QtGVB8_gtd8ywFc"/>
         {/* Font Preconnections */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/>
       </head>
 
-      <body
-        className={`${inter.variable} ${merriweather.variable} ${sen.variable} ${libreBaskerville.variable} antialiased`}
-      >
+      <body className={`${inter.variable} ${merriweather.variable} ${sen.variable} ${libreBaskerville.variable} antialiased`}>
         {/* Google Ads Tag */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-18388859425"
-          strategy="afterInteractive"
-        />
-
+        <Script src="https://www.googletagmanager.com/gtag/js?id=AW-18388859425" strategy="afterInteractive"/>
         {/* Google Analytics (GA4) */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-GTF9RE9V9K"
-          strategy="afterInteractive"
-        />
-
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-GTF9RE9V9K" strategy="afterInteractive"/>
         {/* Google Tags Configuration */}
         <Script id="google-tag-config" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-
             gtag('config', 'AW-18388859425');
             gtag('config', 'G-GTF9RE9V9K');
           `}

@@ -2,6 +2,57 @@
   {
   "category": "investing",
   "topic": "US Investing",
+  "slug": "sp500-sinks-2-9-percent-inflation-fed-hikes",
+  "title": "S&P 500 Sinks 2.9% as Inflation and Fed Hikes Rattle Investors",
+  "image": "/images/news-img/sp500-sinks-2-9-percent-inflation-fed-hikes.webp",
+  "date": "December 11, 2026",
+  "shortdescription": "Wall Street had a sharp sell-off on Thursday. The S&P 500 fell 2.9% and the Dow dropped 1,587 points as inflation held at 3.7%, the Fed signaled more hikes and AI financing worries grew.",
+  "sub": [
+    {
+      "title": "A hard day for investors",
+      "descr": "Stocks fell sharply on Thursday, December 10, as three worries landed at once: inflation that is still high, a Federal Reserve expected to keep raising interest rates and doubts about how the AI boom will be paid for. If you are trying to follow the latest US investing news, here is a plain-English look at what happened, what it means for your portfolio and what to watch next. This is for information only and is not investment advice."
+    },
+    {
+      "title": "How the Market Closed on Thursday",
+      "descr": "The S&P 500 fell 211.50 points, or 2.9%, to 7,046.57, which is 9.9% below its all-time high, according to the Associated Press. The Dow Jones Industrial Average dropped 1,586.58 points, or 3.1%, to 49,148.59. The Nasdaq Composite lost 729.04 points, or about 3%, to 23,334.34. All 11 S&P 500 sectors closed lower, and nearly 95% of S&P 500 stocks fell, per Xinhua and the AP. Materials fell the most, down 3.93%, followed by technology, down 3.82%. Consumer staples fell the least, down 1.57%."
+    },
+    {
+      "title": "Inflation Stays High at 3.7%",
+      "descr": "The Labor Department reported that consumer prices were 3.7% higher in November than a year earlier, in line with forecasts, according to CBS News. Prices fell 0.1% from October as gasoline dropped almost 9%, but food rose 0.5%. Core prices, which exclude food and energy, rose 0.2% on the month and 2.9% from a year earlier, per CoinDesk. Heather Long of Navy Federal Credit Union said November was \"the 8th straight month of inflation wiping out all wage gains.\" Jeff Schulze of Franklin Templeton Institute called the data \"a welcome breather, but one reading shouldn't move the needle\" for the Fed."
+    },
+    {
+      "title": "The Fed and the AI Bill Weigh on Stocks",
+      "descr": "The Fed raised rates a quarter point to 4%-4.25% on Wednesday, and its projections point to at least two more hikes in 2027. Higher rates make borrowing more expensive and can pull money away from stocks into bonds. AI worries added to the pressure. Xinhua reported that Nscale, a data center developer backed by Nvidia, said it would ramp down work at its West Virginia campus while it sorts out financing, which renewed concern about how data center spending will be funded. Nvidia's delayed filings also flagged risks from partners struggling to raise capital. Chris Zaccarelli of Northlight Asset Management said the market is \"warning the Fed, this economy is good\" and that fast rate hikes could \"kill the golden goose.\" President Donald Trump criticized the Fed on social media, according to the AP."
+    },
+    {
+      "title": "Biggest Movers: Nvidia, Ciena and Homebuilders",
+      "descr": "Nvidia fell 5.5% after its delayed quarterly filing and CEO Jensen Huang's closed-door session with the House Intelligence Committee, according to the AP and Xinhua. Ciena dropped 11.6% after a weaker-than-expected profit. Housing-related stocks fell on mortgage-rate worries, with Builders FirstSource down 6.7% and Lennar down 4.3%. Adobe slipped 1.96% after its soft 2027 revenue outlook, while Broadcom rose about 2% on strong results. The 10-year Treasury yield climbed as high as 4.99% before easing to 4.92%. Brent crude settled at $90.18, and bitcoin fell toward $47,000."
+    },
+    {
+      "title": "What Days Like This Teach Long-Term Investors",
+      "descr": "A sharp one-day drop is a reminder of three simple ideas. First, a handful of big technology stocks now drive much of the market, so index funds can fall hard when they stumble. Second, rising interest rates can pressure both stocks and bonds, and one report from TradingKey put the S&P 500's start to December as its worst since 1980, though that comes from a single source. Third, spreading your money across different sectors, company sizes and types of investments can soften the blows, and investors who sell in a panic can lock in losses. If you are unsure how this applies to you, a licensed financial adviser can help."
+    },
+    {
+      "title": "What to Watch Next for Investors",
+      "descr": "There are four things to watch. First, whether stocks steady or fall again on Friday, December 11. Second, the federal funding deadline at midnight Friday. Third, whether Nvidia's filings and Huang's testimony lead to new questions about AI spending. Fourth, the Fed's next meeting on January 26 to 27, where officials will decide whether to raise rates again. Expect more big swings while uncertainty about rates and AI remains high. Check the latest figures before you publish."
+    }
+  ],
+  "author": {
+    "name": "David Thompson",
+    "role": "News Reporter",
+    "bio": "",
+    "image": "/images/authors/david-thompson.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "investing",
+  "topic": "US Investing",
   "slug": "us-stocks-worst-november-since-2008-alphabet-rally",
   "title": "Stocks Rebound as S&P 500 Ends Its Worst November Since 2008",
   "image": "/images/news-img/us-stocks-worst-november-since-2008-alphabet-rally.webp",

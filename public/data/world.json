@@ -1,6 +1,57 @@
 [
   {
   "category": "world",
+  "topic": "Diplomacy, War and Global Politics",
+  "slug": "eisenkot-government-g20-miami-putin-claims-hormuz",
+  "title": "Eisenkot Ousts Netanyahu as G20 Opens in Miami Amid Hormuz Tension",
+  "image": "/images/news-img/eisenkot-government-g20-miami-putin-claims-hormuz.webp",
+  "date": "December 14, 2026",
+  "shortdescription": "Israel has a new prime minister after a 58-50 Knesset vote, world leaders gather in Miami for the G20, Putin makes disputed battlefield claims, and tankers are hit by mines in the Strait of Hormuz. Here is a plain-English guide to where each story stands.",
+  "sub": [
+    {
+      "title": "A new Israeli government, a G20 summit and wars that go on",
+      "descr": "The week's biggest political change came in Israel, where Benjamin Netanyahu's time as prime minister ended in a Knesset vote. Leaders are now arriving in Florida for the G20, while the wars in Ukraine and around Iran continue with no settlement in sight. Here is a plain-English guide to the biggest international stories as of December 14, 2026."
+    },
+    {
+      "title": "Eisenkot Becomes Israel's Prime Minister",
+      "descr": "On Thursday, December 10, the Knesset approved a government led by Gadi Eisenkot by 58 votes to 50, according to Al Jazeera and the Times of Israel. He was sworn in as Israel's 15th prime minister, ending Netanyahu's tenure. Eleven lawmakers abstained, including members of the Arab-led Joint List, which let Eisenkot take office without an absolute majority of 61, Al Jazeera reported. The cabinet includes Avigdor Liberman at defence, Yair Golan at national security and Yair Lapid at foreign affairs. Eisenkot said, \"We must create unity in Israeli society,\" and promised a committee to investigate the October 7, 2023 attacks. Netanyahu called the government one built on \"lies\" and vowed to topple it \"much quicker than you think.\" The coalition relies on outside support, so its stability will be tested early."
+    },
+    {
+      "title": "Gaza Strikes Continue as the New Government Starts Work",
+      "descr": "Israeli strikes killed about ten Palestinians in Gaza on Friday, December 11, according to local rescuers cited by Le Temps. The Israeli army said it targeted Hamas operatives, and reports say a strike also hit a school sheltering displaced people in Gaza City. The new defence minister said the government would reinstate administrative detention for violent settlers in the West Bank, which the previous government had ended. These casualty figures come from local officials and have not been independently verified."
+    },
+    {
+      "title": "Putin Claims Territory Gains That Monitors Dispute",
+      "descr": "Russian President Vladimir Putin said Russian forces had taken more than 8,100 square kilometres of Ukrainian territory in 2026, a figure attributed to military chief Valery Gerasimov, according to Al Jazeera. The Institute for the Study of War estimates the real gain at only about 83 square kilometres. CIA Director John Ratcliffe said on December 5 that there was \"virtually a strategic stalemate\" and that \"Russia's not doing well.\" Europe's five largest economies said they were prepared for talks with Russia, while Zelenskyy has rejected pressure to give up land. At the Zaporizhzhia nuclear plant, which has run on emergency diesel generators since November 25, the IAEA brokered a ninth local ceasefire from December 5 so repairs could begin. The sources reviewed do not confirm whether outside power has been restored."
+    },
+    {
+      "title": "Mines Hit Tankers in the Strait of Hormuz",
+      "descr": "Iran's Revolutionary Guards said two oil tankers exploded after hitting naval mines in the Strait of Hormuz, according to Al Jazeera's live coverage on December 11. The UK Maritime Trade Operations has logged 115 incident reports there since the war began. The State Department said the United States had halted Iran's oil trade, and Treasury Secretary Scott Bessent said Tehran would lose all oil revenue by the end of December. Iran's rial has lost nearly 58 percent of its value over the past year, and Tehran has closed some schools and campuses to save energy. These claims come from the parties involved and could not be independently checked."
+    },
+    {
+      "title": "G20 Leaders Gather at Trump's Doral Resort",
+      "descr": "The G20 summit is scheduled for December 14 and 15 at Trump National Doral in Miami, the first US-hosted summit in 17 years. Reports say Russia will be represented by Foreign Minister Sergey Lavrov, because Putin is not attending, and Zelenskyy was not invited. A report says Chinese President Xi Jinping will take part and meet Trump, with the Chinese Embassy confirming his participation, though that comes from one source. South Africa was not invited. The reported agenda covers deregulation and growth, artificial intelligence and energy supply chains, with oil prices still elevated."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "First, the G20 outcome, including whether leaders issue a joint statement and what comes of any Trump meeting with Xi. Second, whether Eisenkot's minority government survives its first weeks and what it does about the October 7 inquiry and the Gaza ceasefire. Third, whether peace talks on Ukraine start and whether Zaporizhzhia regains outside power. Fourth, whether more ships are hit in the Strait of Hormuz. Check for updates before publishing, because several of these stories are changing by the hour."
+    }
+  ],
+  "author": {
+    "name": "Aisha Patel",
+    "role": "Global Affairs Correspondent",
+    "bio": "",
+    "image": "/images/authors/aisha-patel.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "world",
   "topic": "War, Elections and Diplomacy",
   "slug": "kyiv-attack-spain-election-gaza-stabilization-force",
   "title": "Kyiv Hit by Daytime Attack as Spain Votes Right and Gaza Force Nears",

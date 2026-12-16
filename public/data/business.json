@@ -52,6 +52,53 @@
   },
   {
   "category": "business",
+  "topic": "AI Spending, Earnings and Deals",
+  "slug": "oracle-beats-estimates-cash-burn-verizon-fidium-deals",
+  "title": "Oracle Beats Estimates but Burns $24.4B as AI Funding Worries Linger",
+  "image": "/images/news-img/oracle-beats-estimates-cash-burn-verizon-fidium-deals.webp",
+  "date": "December 16, 2026",
+  "shortdescription": "Oracle beat estimates on cloud growth but burned $24.4 billion in cash and saw its backlog fall, Verizon, Samsung, Ensign and a Nu Skin buyout group announced deals worth billions, and Micron reports Thursday. Here is what to know.",
+  "sub": [
+    {
+      "title": "AI spending takes center stage again",
+      "descr": "Oracle's results this week put the biggest question in business on the table again: can the AI boom pay for itself? Meanwhile, dealmakers have been busy, and a heavy earnings and policy week continues. This guide covers the biggest US business stories as of December 16, 2026."
+    },
+    {
+      "title": "Oracle Beats Estimates as Cloud Sales Jump 146%",
+      "descr": "Oracle reported fiscal second-quarter results on Monday, December 14, after the market closed. Revenue rose 38% to $22.1 billion, above the $21.3 billion analysts expected, according to The Motley Fool. Adjusted earnings were $2.04 a share against a Street estimate of about $1.89. Cloud infrastructure revenue rose 146% to $10.0 billion, about $1 billion above expectations, according to The Daily Upside. Oracle said it signed about $42 billion in new cloud contracts, including with Google and Meta, according to Money Morning, and fiscal 2027 adjusted earnings guidance is at least $8.10 a share."
+    },
+    {
+      "title": "A Record Cash Burn and a Smaller Backlog",
+      "descr": "The cost of that growth was steep. Capital spending was $30.8 billion in the quarter, and free cash flow was negative $24.4 billion, compared with an expected negative $14.5 billion, according to The Motley Fool. Oracle's remaining performance obligations, or contracted backlog, fell $26 billion from the prior quarter to $638 billion, though they were still up from a year earlier, according to the Daily Upside. A research note by 456x said Oracle blamed contracts removed because of a new Commerce Department rule on remote access to advanced chips, which has not been confirmed elsewhere. Oracle said it is fully funded through fiscal 2030 and expects cash flow to turn positive in fiscal 2028. It plans $90 billion to $95 billion in capital spending this fiscal year. It has about $135 billion in debt, and nearly half of its backlog comes from OpenAI, according to the Daily Upside."
+    },
+    {
+      "title": "Investors Weigh the Reaction",
+      "descr": "Reports on the stock's reaction differ. The Daily Upside said shares rose 0.8% in after-hours trading, Money Morning said they settled near $98.60 in Tuesday trade, about 1% above Friday's close, and The Motley Fool reported a gain of about 9.9% to $108.32 on Tuesday. Check the final closing price before quoting a figure. Shares were still down roughly 49% this year, according to the Daily Upside. Critics argue that the funding plan relies on tenants bringing their own hardware, customer prepayments and vendor financing, and that Oracle's credit rating sits one notch above junk, according to The Motley Fool."
+    },
+    {
+      "title": "Dealmakers Stay Busy",
+      "descr": "A roundup of announcements from Fly on the Wall listed several deals from the past week. Verizon agreed to buy fiber provider Fidium for about $6.5 billion and bought spectrum licenses from Array Digital Infrastructure for $1.5 billion, both subject to regulatory approval. Samsung Electronics said it would buy thermal management company Modexus Solutions for $267.35 a share in cash, an equity value of about $14.5 billion, with closing expected in mid-2027. Ensign Group agreed to buy 38 Texas skilled nursing facilities for $1.06 billion, and a group led by Sandlot Partners, including Nu Skin's founders, offered $5.30 a share to take the company private, a 46.8% premium. Most of these deals are subject to regulatory or shareholder approval and have not closed."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "First, retail sales data, due Wednesday, and Micron's results on Thursday, with margins and its order backlog in focus. Second, Commerce Secretary Howard Lutnick's sworn closed-door interview with the Senate Banking Committee on Thursday, December 17, about oversight of Nvidia chip exports. Third, whether more AI companies follow Oracle in raising or restructuring funding, and how credit markets treat them. Fourth, the Friday quarterly options expiration known as triple witching. This article is for general information only and is not financial or investment advice. Prices and results can change quickly, so check current figures before making any decision."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Staff Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "business",
   "topic": "Chips, Cybersecurity and Layoffs",
   "slug": "nvidia-115-billion-quarter-after-huang-exit-palo-alto-applied-compute-qualcomm-yelp-job-cuts",
   "title": "Nvidia Posts $115.8B Quarter After CEO Exit; Qualcomm, Yelp Cut Jobs",

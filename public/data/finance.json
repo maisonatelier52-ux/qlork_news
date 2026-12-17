@@ -1,6 +1,57 @@
 [
   {
   "category": "finance",
+  "topic": "Retail Sales, Dollar and Fed Hike Bets",
+  "slug": "retail-sales-flat-dollar-21-month-high-fed-hike-bets",
+  "title": "Retail Sales Flat as Dollar Hits 21-Month High and Fed Bets Build",
+  "image": "/images/news-img/retail-sales-flat-dollar-21-month-high-fed-hike-bets.webp",
+  "date": "December 17, 2026",
+  "shortdescription": "November retail sales were flat but core spending beat forecasts, the dollar hit a 21-month high and traders lean toward a January Fed hike as stocks bounced back.",
+  "sub": [
+    {
+      "title": "Retail sales stall, but the core reading is strong",
+      "descr": "US retail and food services sales were flat in November, matching forecasts, according to Census Bureau figures reported on December 16. Total sales came to about $748.7 billion, roughly 6.2% higher than a year earlier. Under the headline, the picture was firmer. The control group, which strips out autos, gasoline, building materials and food services and feeds directly into GDP estimates, rose 0.7% against a 0.4% forecast. Sales excluding autos were unchanged versus an expected 0.1% decline. Gasoline station receipts fell 5.3%, which pulled the headline lower. October was reportedly revised up to 0.3% from 0.2%, though one source's revision details were internally inconsistent, so treat the revised figures with caution."
+    },
+    {
+      "title": "Wall Street snaps back after the Dow's worst day of the month",
+      "descr": "US stocks rebounded on Wednesday, December 16, as buyers returned to beaten-down chip and AI names. According to CNBC's closing report, the Dow Jones Industrial Average gained 202.91 points, or 0.43%, to 47,916.42, ending a five-session losing streak. The S&P 500 rose 1.17% to 6,974.08 and the Nasdaq Composite climbed 1.48% to 23,448.50. Reuters reported tech up 2.5%, with Nvidia up 3.4% as the biggest Dow gainer, AMD up about 9% and Sandisk up 12%. The bounce followed Tuesday's 786-point Dow drop, which had erased the index's 2026 gains. After Wednesday's close the Dow is off about 0.3% for the year, the Nasdaq is up about 0.9% and the S&P 500 holds a small gain."
+    },
+    {
+      "title": "The dollar surges as yields and rate gaps widen",
+      "descr": "The bigger story outside equities was the dollar. A Reuters markets column reported the greenback rose 0.8% on Wednesday to a fresh 21-month high, with the euro at its weakest since March of last year and dollar/yen above 162. Long-dated US yields rose about 6 basis points and the curve steepened for a second day, with the 2s/10s spread reaching about 20 basis points. The column said investors are betting the gap between US and other countries' interest rates will widen, and it cited Goldman Sachs's US financial conditions index at its highest since April of last year. Oil gained about 3% and gold slipped about 2%. Readings of the 10-year Treasury yield this week ranged from roughly 4.84% to 4.89% depending on the source and time of day."
+    },
+    {
+      "title": "Traders lean toward another Fed hike in January",
+      "descr": "The Federal Reserve raised its target range by a quarter point to 4.00%-4.25% on December 9, and the data since has kept the next move in play. After a hotter-than-expected core producer price reading, one December 16 report said futures implied roughly an 80% chance of a quarter-point hike at the January 26-27 meeting. That figure comes from a single report and moves with every data release, so it is best read as a snapshot, not a forecast. The Reuters column added a minority view that the Fed could eventually be forced to cut if equity declines worsen. For now, the central question for markets is whether the retail data, the inflation prints and the AI-driven swings in stocks change the January debate."
+    },
+    {
+      "title": "Bitcoin stays under pressure near $47,000",
+      "descr": "Crypto has struggled since the Fed's December 9 hike. CoinDesk reported bitcoin slipped below $50,000 after the decision, with more than $471 million in liquidations. FXStreet put bitcoin near $46,870 on December 14, with total crypto market capitalization around $1.70 trillion and analysts flagging $40,000 as a possible retest level. Fortune's tracker showed bitcoin roughly 31% below its price a month earlier. A separate Kitco review noted that the biggest crypto-treasury companies were trading at discounts to the value of their holdings. These are December 14 readings, and prices move around the clock, so check a live quote before relying on any number."
+    },
+    {
+      "title": "What it means for borrowers and savers",
+      "descr": "Higher yields are feeding straight into household borrowing costs. Freddie Mac's survey showed the average 30-year fixed mortgage at 7.23% on December 10, up from 7.21%, and about a full percentage point above a year earlier. The next weekly reading is due Thursday, December 17. Savers, meanwhile, benefit from the higher short-term rates the Fed has put in place, while anyone carrying variable-rate debt faces pressure if more hikes follow. A stronger dollar can also make imports cheaper for US shoppers but squeeze exporters and companies with large overseas revenue."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Thursday, December 17 is crowded. Freddie Mac releases its weekly mortgage rate survey, the European Central Bank and the Bank of England both have rate decisions on the calendar, and Micron reports earnings, a read on AI memory demand. Commerce Secretary Howard Lutnick is also scheduled for a closed-door Senate Banking Committee interview on Nvidia chip exports. Friday, December 18 brings quarterly options expiration, known as triple witching, which can add volatility. The Fed's next meeting is January 26-27, 2027. This article is for general information only and is not investment, tax or financial advice."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Finance Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "finance",
   "topic": "Crypto and Cybersecurity Stocks",
   "slug": "bitcoin-two-year-low-nsa-encryption-warning",
   "title": "Bitcoin Falls to 2-Year Low on NSA Warning as Cyber Stocks Surge",

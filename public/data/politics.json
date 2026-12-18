@@ -1,6 +1,57 @@
 [
   {
   "category": "politics",
+  "topic": "Epstein Veto Override, Lutnick Hearing and Farm Bill",
+  "slug": "epstein-veto-override-lutnick-senate-farm-bill",
+  "title": "Congress Overrides Trump's Epstein Veto as Lutnick Faces Senate",
+  "image": "/images/news-img/epstein-veto-override-lutnick-senate-farm-bill.webp",
+  "date": "December 18, 2026",
+  "shortdescription": "Congress overrode Trump's veto of the Epstein records bill, Lutnick defended Nvidia chip sales in a three-hour hearing, and the farm bill advanced.",
+  "sub": [
+    {
+      "title": "Congress overrides Trump's veto of the Epstein records bill",
+      "descr": "Lawmakers overrode President Donald Trump's veto of the Epstein Files Transparency Act II on Thursday, December 17, 2026, and the measure became law less than a day after he vetoed it. The Senate vote was 98-1: voting began at 1:16 p.m. and the bill passed over the president's objections at 2:01 p.m. Sen. Tommy Tuberville voted no, and Sen. Chris Murphy did not vote, according to the Senate Daily Press record. The House also voted overwhelmingly to override, though a tally was not available in the sources reviewed. Trump kept criticizing the bill during the vote, saying it would leave federal officials vulnerable to \"highly political\" prosecutors, and the Justice Department signaled it may fight some of the law's provisions in court."
+    },
+    {
+      "title": "How the bill got to a veto fight",
+      "descr": "The follow-up law was designed to strengthen the transparency rules in the original Epstein Files Transparency Act, which Trump signed in November 2025 after it cleared Congress by near-unanimous margins. The House passed the new version 419-4 on December 1, 2026, with Republican Reps. Clay Higgins, Tom McClintock, John Rutherford and Pete Sessions voting no. The Senate approved it by unanimous consent the next day, without a recorded vote. That left Trump with a choice that he did not make publicly for about two weeks. He said on December 4 that he would look at whether the bill was \"worthy\" of signing."
+    },
+    {
+      "title": "What the new law changes, and what could come next",
+      "descr": "With the override complete, the law takes effect without the president's signature. The open question is how the Justice Department responds. Officials have signaled they may challenge parts of it in court, so a legal fight over how and when additional records are released is possible. Lawmakers who backed the bill have argued the first law fell short of full disclosure. Those details are likely to matter more than the vote totals in the weeks ahead."
+    },
+    {
+      "title": "Lutnick pushes back on Nvidia chip questions in Senate Banking",
+      "descr": "Commerce Secretary Howard Lutnick testified for more than three hours before the Senate Banking Committee on Thursday as a national security probe into advanced AI chip sales widens. He said it was not his job to block Singapore-based Megaspeed from buying Nvidia's advanced chips and shifted blame for any delay in restricting those sales. Senators pressed him on whether his family profited from chip sales, and the sources reviewed do not say how he answered. Lutnick also claimed that a former Megaspeed executive, who had an affair with Nvidia CEO Jensen Huang, will soon be indicted by the Justice Department. That is his claim as reported, not a confirmed indictment. Republican Sen. Tim Scott demanded documents from Commerce on how the department handled the matter."
+    },
+    {
+      "title": "Farm bill clears a key Senate vote",
+      "descr": "The Senate voted 92-7 on Thursday morning to end debate on the five-year farm bill, H.R. 11270. No votes came from Sens. John Barrasso, Mike Lee, Cynthia Lummis, Ashley Moody, Rand Paul, Eric Schmitt and Rick Scott, and Murphy did not vote. The House passed the package 376-43 on December 11. The bill delays for two years looming changes to the nation's nutrition assistance program that were part of last year's Republican tax law. A final Senate vote was still pending in the sources reviewed, and Senate leaders had been aiming to finish before the chamber leaves for the year."
+    },
+    {
+      "title": "Other Senate business before the break",
+      "descr": "Majority Leader John Thune filed cloture on Gregory Butler's nomination to the Fifth Circuit, with other judicial nominees including Joseph Falvey also awaiting votes. The Senate also passed the Improving Mental Health Access for Students Act by voice vote and the MAPS Act by unanimous consent. The Senate Daily Press page listed the next vote as to be determined. Democrats take control of both chambers on January 3, 2027, which raises the stakes on what clears before then."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Watch for the Justice Department's next move on the Epstein law, including any court filing. Look for the Senate's final farm bill vote and whether the chamber confirms more judges before leaving. Lutnick's promised documents for the Banking Committee and any indictment tied to Megaspeed would be the next markers in the chip probe. Reporting on the House override tally and the final schedule may still change, so check official roll call pages."
+    }
+  ],
+  "author": {
+    "name": "David Thompson",
+    "role": "News Reporter",
+    "bio": "",
+    "image": "/images/authors/david-thompson.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "politics",
   "topic": "Senate Leadership and Epstein Bill",
   "slug": "schumer-retire-2028-epstein-bill-permitting-law",
   "title": "Schumer Won't Seek Reelection; Epstein Bill Awaits Trump's Decision",

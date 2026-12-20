@@ -1,6 +1,53 @@
 [
   {
   "category": "economy",
+  "topic": "Consumer Sentiment, Inflation and the Week Ahead",
+  "slug": "consumer-sentiment-10-month-high-pce-gdp-week",
+  "title": "Consumer Sentiment Hits a 10-Month High as PCE Inflation Test Looms",
+  "image": "/images/news-img/consumer-sentiment-10-month-high-pce-gdp-week.webp",
+  "date": "December 20, 2026",
+  "shortdescription": "Michigan sentiment rose to 56.4, a 10-month high, while inflation stays near 3.7%. PCE and GDP data land Wednesday in a holiday-shortened week.",
+  "sub": [
+    {
+      "title": "Consumers turn more upbeat in December",
+      "descr": "US consumer sentiment rose to a 10-month high in December, according to the University of Michigan's final reading released on Friday, December 18, 2026. The index climbed nearly five points to 56.4, topping the median forecast in a Bloomberg survey of economists, as households grew more optimistic about their finances and the economy. A weekly economic recap put the November reading at 51.5 and still called confidence weak, so the improvement starts from a low base."
+    },
+    {
+      "title": "Cheaper gasoline and a calmer politics help the mood",
+      "descr": "The Associated Press reported that consumer confidence has improved as gas prices keep falling and election-related uncertainty has ended. It also noted that the improvement caps a weak year for households, which faced a squeeze from higher gasoline, food and clothing costs. Much of that pressure came from the war with Iran that began in February and disrupted oil shipments through the Strait of Hormuz, the AP said. The Conference Board's December confidence survey is due on Tuesday, and economists expect further improvement."
+    },
+    {
+      "title": "Inflation is still well above the Fed's goal",
+      "descr": "Better moods have not erased the price problem. The Bureau of Labor Statistics said consumer prices rose 3.7% in the 12 months ending in November, and core prices, which exclude food and energy, rose 2.9%. Energy prices were up 13.9% from a year earlier. Prices fell 0.1% from October on cheaper gasoline, but the AP noted that the Fed's preferred gauge, the PCE price index, ran at 3.8% in October against a 2% target. The Fed recently raised its benchmark rate to 4.00%–4.25% to cool inflation. The AP also said wage growth remains weak and is not keeping up with prices."
+    },
+    {
+      "title": "Mortgage rates ease but housing stays frozen",
+      "descr": "Freddie Mac said on December 17 that the average 30-year fixed mortgage rate fell to 7.15%, its lowest level in over a month. Chief economist Sam Khater called it a positive shift for prospective buyers heading into the new year. Builders remain gloomy. The National Association of Home Builders' index slipped one point to 24 in December, the lowest since April 2012. NAHB chief economist Robert Dietz said that because housing typically leads the economy, the group's forecast for lower single-family construction in 2027 is \"a warning sign for macroeconomic conditions next year.\""
+    },
+    {
+      "title": "A holiday-shortened week with key inflation and growth data",
+      "descr": "The week ahead is light on days but heavy on numbers. On Tuesday, December 22, the Conference Board releases its consumer confidence survey. On Wednesday, December 23, the government releases the November PCE inflation report, and the final update on third-quarter GDP, which economists expect to remain unchanged from its revised 4.3% pace, according to the AP. Forecasters expect core PCE to rise 0.2% in November and hold at 3.3% over the year, according to a weekly economic recap. Weekly jobless claims follow on Thursday, and US markets close on Friday, December 25, for Christmas Day."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Watch whether Wednesday's PCE report confirms that price pressure is easing or stays near 3%, since it will shape expectations for the Fed's next move. Also watch whether sentiment gains hold after the Conference Board survey, and whether mortgage rates keep slipping below 7.15%. The next consumer price report, for December, is due January 13. This article is for general information only and is not financial or investment advice."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Staff Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "economy",
   "topic": "Jobs, Inflation and the Fed",
   "slug": "us-lost-6000-jobs-november-fed-rate-hike-wednesday",
   "title": "US Lost 6,000 Jobs in November as Fed Eyes Wednesday Rate Hike",

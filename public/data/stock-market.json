@@ -2,6 +2,61 @@
   {
   "category": "stock-market",
   "topic": "Stock Market",
+  "slug": "sp500-best-three-day-run-micron-nike-fall-pce-week",
+  "title": "S&P 500 Posts Best 3-Day Run Since April 2025; PCE Tests Rally",
+  "image": "/images/news-img/sp500-best-three-day-run-micron-nike-fall-pce-week.webp",
+  "date": "December 21, 2026",
+  "shortdescription": "The S&P 500 closed Friday at 7,301.33, up 3.3% on the week and its best three-day run since April 2025, as Micron and Nike fell and investors turn to Wednesday's PCE inflation report.",
+  "sub": [
+    {
+      "title": "Wall Street Starts the Holiday Week After a Wild Swing",
+      "descr": "US stocks ended Friday, December 18, with a third straight gain, and the S&P 500 finished the week at 7,301.33, up 3.3%. The index had fallen about 12% below its October 6 record on Tuesday before the rebound. Markets are closed this weekend, so the next move comes when trading resumes this week. Here is a plain-English look at what moved, what could move prices next and what it means if you invest."
+    },
+    {
+      "title": "Friday: All Three Major Indexes Rise Again",
+      "descr": "The S&P 500 rose 1.46% to 7,301.33, the Dow Jones Industrial Average gained 1.23% to 49,574.63 and the Nasdaq Composite climbed 1.92% to 24,888.18, according to News Daily About Equities. The Russell 2000 of smaller companies added 0.72% to 2,687.17. For the week, the Nasdaq gained 5.5%, the S&P 500 3.3% and the Dow 1.2%, and all 11 S&P 500 sectors rose on Friday. The AP reported it was the S&P 500's best three-day stretch since April 2025. The VIX fear gauge dropped to 17.39, from 25.40 on Tuesday, according to The Company Chronicle."
+    },
+    {
+      "title": "From a Near-12% Drop to a Three-Day Comeback",
+      "descr": "The Glass Desk reported that the S&P 500 closed Tuesday at 6,893.46, about 11.8% below its record, after a hot core producer-price reading and a rally in Oracle failed to lift the market. The index then rose about 5.9% in three sessions to Friday's close. The AP said it is back within 6.6% of its all-time high. The Dow lagged for the week, and it still sits about 2.3% below its December 9 close of 50,735.17, The Company Chronicle noted."
+    },
+    {
+      "title": "Micron Slips After Earnings, Nike Falls, Carnival and Darden Rise",
+      "descr": "Micron fell 6.2% to $806.37 on Friday after beating on earnings and revenue. News Daily About Equities said management flagged pressure on NAND demand, while The Company Chronicle did not state a cause and noted the stock is still above its December 15 close. Nike fell 6.65% to $31.75 after results that missed on profit and revenue, according to News Daily About Equities. Carnival rose 6.51% to $31.25 after its quarterly report and a 33% dividend increase, and Darden gained 5.99% to $245.37, a 52-week high. Winnebago dropped 6% after cutting its fiscal 2027 outlook."
+    },
+    {
+      "title": "Chip, Cybersecurity and Other Movers",
+      "descr": "Nvidia gained 2.5% to $141.22 and AMD rose 1.1%, according to The Company Chronicle. Cybersecurity names jumped, with CrowdStrike up 5.8% to $255.14, Fortinet up 5.8% to $189.82 and Palo Alto Networks up 4.6% to $487.45. The same report found no filing that explained the cybersecurity move. Friday also brought a quadruple-witching expiry that News Daily About Equities put at roughly $7.6 trillion, a record, plus the S&P 500 quarterly rebalance and the Nasdaq-100 reconstitution at the close. Quarterly expirations can exaggerate late-day moves."
+    },
+    {
+      "title": "Yields, Oil and Gold",
+      "descr": "The 10-year Treasury yield held near 4.98%, so borrowing costs did not follow stocks lower, according to The Company Chronicle, which also showed the 2-year yield at 4.81%, up from 4.74%. The Federal Reserve raised rates to 4%-4.25% on December 9 and projects further hikes, the same report said. WTI crude traded near $80.95, down 0.7%, and gold futures fell 1.7% to $3,669.30. The dollar index was near 106.1."
+    },
+    {
+      "title": "The Week Ahead: PCE Inflation, GDP and a Santa Rally Test",
+      "descr": "Reuters reported that Wednesday's personal consumption expenditures report is the key data point, and a Reuters poll of economists expects core PCE to rise 3.3% over the 12 months through November. Markets expect about two Fed rate hikes in 2027, and the reading could shift that view. The week also brings consumer confidence and an updated look at third-quarter GDP, and markets are closed Friday for Christmas, so trading volume is expected to thin. The Santa Claus rally window runs from Thursday through January 5. Since 1950 it has averaged a 1.2% S&P 500 gain, according to the Stock Trader's Almanac. The S&P 500 is up about 5% for the year but on pace for a fourth straight monthly decline, its first such year-end streak since 1941. Brent Schutte of Northwestern Mutual Wealth Management said \"I don't think we're out of the woods yet.\" Investors are also asking whether massive AI infrastructure spending is sustainable."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Watch four things. First, Wednesday's PCE report and what it does to rate-hike expectations. Second, consumer confidence and the updated third-quarter GDP figure. Third, whether the AI and chip rebound holds after Micron's drop. Fourth, whether stocks can post a Santa rally before the year ends, with a shortened holiday week and thinner volume. If you invest, expect big swings, avoid reacting to every headline and think about spreading your money across different sectors. This article is for information only and is not investment advice. Several figures come from secondary market summaries, so check the latest numbers before you publish."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Finance Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "stock-market",
+  "topic": "Stock Market",
   "slug": "tesla-spacex-merger-ends-stocks-rebound-before-fed",
   "title": "Tesla Drops 10% as SpaceX Talks End; Stocks Rebound Before Fed",
   "image": "/images/news-img/tesla-spacex-merger-ends-stocks-rebound-before-fed.webp",

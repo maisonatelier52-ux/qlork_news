@@ -2,6 +2,65 @@
   {
   "category": "real-estate",
   "topic": "US Housing Market",
+  "slug": "housing-starts-permits-low-builders-cut-prices",
+  "title": "Housing Starts Fall 7.1% as Permits Hit Lowest Level Since 2020",
+  "image": "/images/news-img/housing-starts-permits-low-builders-cut-prices.webp",
+  "date": "December 22, 2026",
+  "shortdescription": "Housing starts fell 7.1% to 1.19 million and building permits hit their lowest since April 2020, as builders cut prices and mortgage rates stay above 7%.",
+  "sub": [
+    {
+      "title": "Builders Pull Back While Buyers Stay on the Sidelines",
+      "descr": "New construction is slowing just as demand for existing homes sits near a 16-year low. Census data released December 17 showed housing starts and building permits both fell in November, and builders are cutting prices and offering incentives to move homes. Mortgage rates dipped last week but remain above 7%. If you are trying to follow the latest US real estate news, here is a plain-English look at the numbers, what they mean for buyers and sellers and what to watch next."
+    },
+    {
+      "title": "Housing Starts Slide 7.1% to 1.19 Million",
+      "descr": "Privately owned housing starts fell 7.1% in November to a seasonally adjusted annual rate of 1.191 million, from a revised 1.282 million in October, according to the Census Bureau. Economists polled by investingLive had expected about 1.254 million. The Census Bureau says the monthly change is not statistically significant, according to Inman, so look at the trend, not one month. Single-family starts fell 6.5% to 786,000, the lowest since May 2020 and 15.4% below November 2025, according to the National Association of Home Builders (NAHB). Multifamily starts fell 8.2% to 405,000 but are up 3.8% from a year earlier."
+    },
+    {
+      "title": "Building Permits Fall to the Lowest Since April 2020",
+      "descr": "Building permits dropped 8.2% to a 1.191 million annual rate, the lowest since April 2020, according to Bloomberg and StockAnalysis. Single-family permits fell 4.4% to 743,000 and are down 18.2% from a year earlier, while multifamily permits fell 13.8% to 448,000. Permits point to future construction, so the drop suggests builders expect weak demand to continue. The NAHB said 582,000 single-family homes and 703,000 apartments were under construction."
+    },
+    {
+      "title": "Builders Cut Prices and Offer Incentives",
+      "descr": "The NAHB and Wells Fargo builder confidence index fell one point in December to 24, according to Inman, the lowest reading in more than a decade. Some sources date the last comparable level to 2011 and others to 2012, so check the exact year before publishing. Of builders, 64% offered sales incentives, and those who cut prices took an average of 7% off, the largest average cut since December 2022. NAHB chairman Bill Owens, a builder from Worthington, Ohio, said the housing market is \"essentially stalled\" as construction costs, mortgage rates and affordability concerns weigh on demand. NAHB forecasts further single-family declines in 2026 and 2027, which would be a third straight annual drop."
+    },
+    {
+      "title": "Mortgage Rates Dip but Buyers Hold Back",
+      "descr": "Freddie Mac's average 30-year fixed rate fell to 7.15% on December 17 from 7.23% a week earlier, the first weekly decline since the Fed raised rates on December 9, according to Inman. A year ago the rate was 6.21%. The Mortgage Bankers Association (MBA) said applications fell 0.9% for the week ending December 11, with purchase applications 16% below a year earlier and refinancing 56% below. MBA's Joel Kan described both markets as \"somewhat frozen.\""
+    },
+    {
+      "title": "Prices Soften, but Unevenly",
+      "descr": "Redfin's median US sale price was $383,527 for the four weeks ending December 13, down 0.4% from a year earlier, while asking prices fell 1.2%, the biggest annual drop since January, according to Inman. The median monthly payment slipped to $2,692, the lowest since September. Local markets diverged: Austin prices fell 9.7%, Houston fell 4.9% and San Francisco rose 12.9%. Realtor.com said the starting price for luxury homes, the top 10% of listings, was $1,178,407 in November, down 1.8% from a year earlier and the lowest since December 2021."
+    },
+    {
+      "title": "Where Americans Are Moving",
+      "descr": "Census estimates for July 2025 to July 2026 show Texas gained 188,429 people, the most of any state, and Florida added 78,530, according to Inman. California lost 128,853 and New York lost 47,690. US population growth slowed to 0.15% from 0.52% a year earlier. Migration trends can shape which housing markets stay strong, though they do not change the national picture of high rates and weak sales."
+    },
+    {
+      "title": "The 2027 Outlook: Flat Sales and a 6.8% Rate Forecast",
+      "descr": "NAR forecasts an average 30-year mortgage rate of 6.8% in 2027, with existing-home sales and prices expected to stay flat, according to Inman. Bright MLS chief economist Lisa Sturtevant expects 2026 to end with fewer than 4 million existing-home sales, the fewest since the mid-1990s. A Clever Real Estate survey found that only 15% of 2027 homebuyers would be comfortable buying at a rate of 7% or higher, and that 93% say something could make them delay or cancel a purchase. Forecasts differ, so treat them as estimates."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Watch the MBA's weekly mortgage applications on December 23 and Freddie Mac's weekly rate survey on December 24 to see whether rates keep falling from 7.15%. Wednesday's PCE inflation report could move bond yields and mortgage rates. NAR's December existing-home sales report is due January 12, and the Census Bureau's next new construction report is due January 20, 2027. If you are thinking of buying, compare offers from several lenders, ask builders about incentives and focus on a monthly payment you can comfortably afford rather than trying to time the market. This article is for information only and is not financial advice. Check the latest figures before you publish."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Staff Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "real-estate",
+  "topic": "US Housing Market",
   "slug": "home-sales-lowest-since-2010-fed-hike-mortgage-rates",
   "title": "Home Sales Hit Lowest Pace Since 2010 as Fed Raises Rates Again",
   "image": "/images/news-img/home-sales-lowest-since-2010-fed-hike-mortgage-rates.webp",

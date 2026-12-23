@@ -2,6 +2,65 @@
   {
   "category": "investing",
   "topic": "US Investing",
+  "slug": "chip-stocks-snap-streak-pce-santa-rally-watch",
+  "title": "Chip Stocks Snap Wall Street's Streak Ahead of Key PCE Report",
+  "image": "/images/news-img/chip-stocks-snap-streak-pce-santa-rally-watch.webp",
+  "date": "December 23, 2026",
+  "shortdescription": "Chip stocks ended Wall Street's four-day winning streak as the House passed chip export curbs, Nvidia was downgraded and investors awaited the PCE inflation report.",
+  "sub": [
+    {
+      "title": "Chip Stocks End a Winning Run Before an Inflation Test",
+      "descr": "Wall Street's four-day winning streak ended on Tuesday, December 22, as chip stocks fell and investors waited for the Federal Reserve's favorite inflation report on Wednesday. If you are following the latest US investing news, here is a plain-English look at what moved the market, what is due next and what it may mean for long-term savers. This article is for information only and is not investment advice."
+    },
+    {
+      "title": "How the Market Closed on Tuesday",
+      "descr": "The S&P 500 fell 31.09 points, or 0.4%, to 7,318.07, according to the Associated Press. The Dow Jones Industrial Average slipped 18.60 points, or less than 0.1%, to 49,781.23. The Nasdaq Composite dropped 271.30 points, or 1.1%, to 24,745.98, and the small-company Russell 2000 fell 0.7% to 2,676.87. Most S&P 500 stocks actually rose, but the chip losses outweighed them. For the year, the S&P 500 is up about 6.9%, the Dow 3.6% and the Nasdaq 6.5%."
+    },
+    {
+      "title": "Why Chip Stocks Fell",
+      "descr": "Two headlines hit semiconductor shares. The House passed legislation 331-0 to tighten exports of advanced chips and chipmaking equipment to US adversaries such as China, and the bill now goes to President Trump. China has threatened to retaliate. Separately, S&P Global Ratings cut Nvidia's credit rating one notch to AA-, from AA, with a negative outlook. It cited governance and internal-control concerns and possible export-control violations under investigation, while saying the company's fundamentals remain strong. Nvidia shares fell roughly 4% to 5%, depending on the source, and the PHLX semiconductor index dropped about 4.6%."
+    },
+    {
+      "title": "Weaker Confidence, Higher Oil and a 5% Treasury Yield",
+      "descr": "The Conference Board's consumer confidence index fell to 92.2 from 102.4, well below the 103.7 that forecasters expected, according to Babypips. Oil rose on tanker attacks in the Gulf, with Brent settling at $93.90 and US crude near $84 to $85, depending on the source. The 10-year Treasury yield held around 5.01%, near its highest level in about two weeks, and gold hovered near $3,600. Bitcoin bounced back toward $47,000 in thin pre-holiday trading. When bond yields reach 5%, safe government debt becomes more attractive compared with stocks, which can weigh on shares."
+    },
+    {
+      "title": "The PCE Inflation Report Is Due Wednesday",
+      "descr": "The Commerce Department is due to release November's personal consumption expenditures, or PCE, price index at 8:30 a.m. Eastern on Wednesday, December 23, along with a final revision of third-quarter growth and weekly jobless claims. The Fed watches core PCE, which leaves out food and energy, to guide interest rates. One outlet reported forecasts near 3.3% for core PCE over the past year, well above the Fed's 2% goal, though estimates vary. A hotter reading could strengthen bets on more rate hikes next year, while a cooler one could help stocks. Stock futures edged higher Tuesday evening ahead of the report."
+    },
+    {
+      "title": "Will There Be a Santa Claus Rally?",
+      "descr": "The so-called Santa Claus rally window covers the last five trading days of the year and the first two of the next. This year it opens Thursday, December 24 and runs through January 5. Historically the period has averaged a gain of about 1.3%, but it has failed in recent years, according to BigGo Finance. The S&P 500 fell about 4.9% in the first 10 sessions of December before bouncing back. Seasonal patterns are not a promise, and they are a poor basis for investing decisions."
+    },
+    {
+      "title": "ETF Money Hits a Record $2 Trillion",
+      "descr": "Investors added $67.3 billion to US-listed exchange-traded funds in the week ending December 11, pushing 2026 inflows past $2 trillion for the first time, according to ETF.com. That tops the roughly $1.5 trillion record set in 2025. Morningstar found that leveraged, options-overlay and single-stock funds made up almost half of this year's new launches, and its analysts warn that many of them are risky and complex. A separate Financial Times analysis found that 512 of 4,687 US funds, about 11%, were so-called zombie ETFs that are more than three years old and too small to cover their costs from fees."
+    },
+    {
+      "title": "What December Teaches Long-Term Investors",
+      "descr": "Short-term swings are a reminder of a few simple ideas. Money you need soon, such as next year's spending, generally should not depend on the stock market. One investor who sold stocks on November 20 to fund a December withdrawal locked in a loss near the low, according to Dividend.com, while a cash or bond buffer would have avoided it. Broad, low-cost funds spread risk across many companies, while narrow bets on one theme or leveraged products can swing hard. Some firms, such as Global X, expect inflation to ease only gradually in 2027 and the Fed to keep a bias toward tightening. A licensed financial adviser can help you decide how any of this applies to you."
+    },
+    {
+      "title": "What to Watch Next for Investors",
+      "descr": "There are four things to watch. First, the PCE report and the final third-quarter growth revision on Wednesday morning. Second, how chip stocks trade after the export bill reaches President Trump's desk and as China responds. Third, whether oil and the 10-year yield keep climbing. Fourth, the shortened trading sessions around Christmas, when thin volume can exaggerate market moves. US stock markets close for Christmas on Friday, December 25. This article is for information only and is not investment advice."
+    }
+  ],
+  "author": {
+    "name": "David Thompson",
+    "role": "News Reporter",
+    "bio": "",
+    "image": "/images/authors/david-thompson.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "investing",
+  "topic": "US Investing",
   "slug": "sp500-sinks-2-9-percent-inflation-fed-hikes",
   "title": "S&P 500 Sinks 2.9% as Inflation and Fed Hikes Rattle Investors",
   "image": "/images/news-img/sp500-sinks-2-9-percent-inflation-fed-hikes.webp",

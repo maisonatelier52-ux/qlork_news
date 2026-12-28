@@ -2,6 +2,65 @@
   {
   "category": "world",
   "topic": "Diplomacy, War and Global Politics",
+  "slug": "hezbollah-chief-killed-kyiv-strikes-hormuz-tankers",
+  "title": "Israel Kills Hezbollah Chief as Kyiv Is Hit After Christmas Truce",
+  "image": "/images/news-img/hezbollah-chief-killed-kyiv-strikes-hormuz-tankers.webp",
+  "date": "December 28, 2026",
+  "shortdescription": "Israel killed Hezbollah's chief of staff near Beirut, Russia hit Kyiv after a Christmas truce, and tankers were hit near the Gulf. Here is where each story stands.",
+  "sub": [
+    {
+      "title": "A violent weekend across the Middle East and Ukraine",
+      "descr": "The holiday lull ended quickly. Israel killed Hezbollah's military chief of staff near Beirut, Russia struck Kyiv shortly after a Christmas ceasefire expired, and more tankers were hit in the Gulf. Here is a plain-English guide to the biggest international stories as of December 28, 2026."
+    },
+    {
+      "title": "Israel Kills Hezbollah's Chief of Staff South of Beirut",
+      "descr": "An Israeli airstrike on Saturday evening hit an apartment in Dohat al-Hoss, south of Beirut, and killed Hezbollah military chief of staff Bilal Abu Issa, according to reports from the BBC, CNN, the Times of Israel and the Guardian, and Hezbollah confirmed his death. It was Israel's closest strike to the capital since the June ceasefire, and Lebanon's Health Ministry said three people died. On Sunday Israel issued an evacuation warning for a building in the Bekaa Valley, its first since September, and Lebanese state media said warplanes then struck it. President Joseph Aoun called the strikes a \"dangerous escalation.\" Hezbollah supporters have also staged sit-in protests on roads to Beirut airport, and Middle East Airlines canceled more than 30 Sunday flights."
+    },
+    {
+      "title": "Tankers Hit Near Hormuz as Iran Rules Out Serious Talks",
+      "descr": "The UK Maritime Trade Operations center said a projectile struck a tanker's engine room about 69 nautical miles northeast of Jubail, Saudi Arabia, on Saturday night, causing a deck fire. It was the second tanker hit off Jubail in three days. Iran's military said four tankers hit mines near the Strait of Hormuz, but Reuters could not verify the claim and the maritime monitor described a projectile, not a mine. Iranian Foreign Minister Abbas Araghchi told Russia's TASS news agency that there are currently no serious negotiations with the United States on a ceasefire and that Tehran has seen no serious US move since November's midterm elections. Reports also say a Revolutionary Guards spokesman threatened US AI infrastructure in the region if the war resumes."
+    },
+    {
+      "title": "Houthi Missile Debris Kills Two in Riyadh",
+      "descr": "Saudi Civil Defence said debris from an intercepted Houthi cruise missile killed two women, an Egyptian and a Syrian, in the Riyadh region and injured 24 others. The Houthis said they targeted two Riyadh power stations and a radar site, though Saudi authorities have not confirmed that any power station was hit. In Iraq, the Kataib Hezbollah militia warned people to stay away from the US embassy in Baghdad, then told its fighters on Sunday to hold off pending new orders, according to The National and ABC News."
+    },
+    {
+      "title": "Russia Strikes Kyiv After the Christmas Truce Ends",
+      "descr": "Russian missiles and drones hit Kyiv about an hour after a 48-hour Christmas ceasefire ended late Friday, according to Ukrainian authorities. More than 3,000 apartment buildings in the capital lost heating, President Volodymyr Zelenskyy said. Over the past day, Russian attacks killed at least 10 people and injured 36 across Ukraine, per the Kyiv Independent, and Ukraine's air force said Russia launched 229 drones overnight, of which 192 were downed or suppressed. Zelenskyy warned that Russia may be stockpiling missiles for a massive attack before the next ceasefire. Ukraine, for its part, said it hit a Russian missile components plant using only domestic missile technology, the first such strike of the war."
+    },
+    {
+      "title": "Peace Talks Wait on the New Year Holidays",
+      "descr": "Russia and Ukraine have agreed to a holiday ceasefire from December 31 to January 2, with another planned for January 6 to 8, after Trump spoke with both leaders on December 11. Zelenskyy has proposed a new round of US-mediated talks in Abu Dhabi after the holidays. The Kremlin said it received a revised peace proposal and Putin is \"analyzing this material,\" while Foreign Ministry spokeswoman Maria Zakharova claimed on December 25 that talks are making \"slow but steady progress.\" Zelenskyy has said security guarantees remain the main sticking point."
+    },
+    {
+      "title": "Netanyahu Backers Clash With Police in Tel Aviv",
+      "descr": "Supporters of former Prime Minister Benjamin Netanyahu clashed with police and blocked the Ayalon Highway in Tel Aviv on Saturday after he told a rally that protests would continue until the government of Prime Minister Gadi Eisenkot falls, according to Reuters. CNN, citing the Associated Press, reported that 31 officers were hurt and about 100 people were arrested, though that figure comes from a single source. In Gaza, Israeli strikes killed 11 people on Saturday, according to the territory's civil defence service, including Shakib al-Awiwi, whom the Israeli military described as head of Hamas's West Bank headquarters. Hamas acknowledged his death. Casualty figures from Gaza have not been independently verified."
+    },
+    {
+      "title": "Other Stories Worth Knowing",
+      "descr": "In Chad, the army said soldiers on a routine border patrol clashed with Boko Haram fighters near Lake Chad on December 24. One roundup citing the army put the toll at 56 soldiers killed and 145 wounded, though other reports described a heavy but unspecified toll. In Sudan, the UN's migration agency estimated that 4,975 people fled the town of Gallabat on Friday alone, and the army and the RSF paramilitary group made conflicting claims about who controls it. A Russian drone crashed in a field in southeastern Poland, and Polish officials said Ukrainian electronic warfare most likely diverted it. Serbia held a presidential election on Sunday, and results were not available at publication. In the Caribbean, a US Navy ship was seen off eastern Cuba, and President Trump said he would decide in the next couple of weeks on military action, according to AFP-based reports. Cuban President Miguel Díaz-Canel said there would be \"no surrender.\""
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "First, whether Russia launches a large attack before the December 31 ceasefire, and whether the holiday truces hold. Second, whether more tankers are hit near Hormuz and whether Washington and Tehran open any real talks, with Trump saying he is \"thinking\" about resuming operations but that there is nothing urgent. Third, whether Israel widens its strikes in Lebanon and how Hezbollah responds. Fourth, whether Eisenkot's government weathers the street protests. Fifth, whether Bangladesh's Sheikh Hasina follows through on a reported return from India, after the chief prosecutor said she would be arrested immediately. Several of these stories are changing by the hour."
+    }
+  ],
+  "author": {
+    "name": "Aisha Patel",
+    "role": "Global Affairs Correspondent",
+    "bio": "",
+    "image": "/images/authors/aisha-patel.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "world",
+  "topic": "Diplomacy, War and Global Politics",
   "slug": "eisenkot-government-g20-miami-putin-claims-hormuz",
   "title": "Eisenkot Ousts Netanyahu as G20 Opens in Miami Amid Hormuz Tension",
   "image": "/images/news-img/eisenkot-government-g20-miami-putin-claims-hormuz.webp",

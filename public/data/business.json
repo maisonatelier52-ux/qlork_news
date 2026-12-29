@@ -52,6 +52,61 @@
   },
   {
   "category": "business",
+  "topic": "US Business",
+  "slug": "holiday-sales-best-since-2022-ares-xplr-ford-recall",
+  "title": "Holiday Sales Hit a 4-Year High as Ares Bids $1B for XPLR",
+  "image": "/images/news-img/holiday-sales-best-since-2022-ares-xplr-ford-recall.webp",
+  "date": "December 29, 2026",
+  "shortdescription": "Holiday sales rose 5.7%, Ares offered $11 a unit for XPLR, Ford widened a carbon monoxide warning, and stocks slipped to start the last week of 2026.",
+  "sub": [
+    {
+      "title": "Stocks start the final week of 2026 with small losses",
+      "descr": "Wall Street gave back some recent gains on Monday, December 28, as several Big Tech stocks fell and travel-related shares slipped after US strikes on Cuba's drone and missile program. According to the Associated Press, the S&P 500 fell 11.96 points, or 0.2%, to 7,418.97. The Dow Jones Industrial Average lost 57.23 points, or 0.1%, to 50,481.92, and the Nasdaq composite dropped 96.52 points, or 0.4%, to 25,090.63. The Russell 2000 slipped 0.3% to 2,692.19. The S&P 500 is up about 8.4% for the year, the Dow about 5% and the Nasdaq about 8%. Other outlets published slightly different closing figures for the S&P 500 and the Dow, so small differences between sources are possible."
+    },
+    {
+      "title": "What moved on a thin holiday session",
+      "descr": "Tesla fell about 2%, Alphabet and Meta about 1% each, and Apple and Microsoft about 0.6%, according to TheStreet's market wrap. Chip stocks were choppy: the Philadelphia semiconductor index opened down 1.7% but, by TheStreet's count, finished up 0.8%, led by equipment makers such as ASML (up 4.3%), Lam Research (up 3.8%) and KLA (up 2.3%). Micron fell 1.8% and Nvidia was little changed. On the upside, Dollar Tree rose 4.3% and Dollar General 3.5%. Moderna fell 6.4%, and the source gave no reason. TheStreet also reported that natural gas futures dropped about 14% on warmer forecasts, a figure that comes from a single source."
+    },
+    {
+      "title": "Holiday shoppers spend the most since 2022",
+      "descr": "Mastercard SpendingPulse said US retail sales rose 5.7% from November 1 through December 20, the strongest holiday growth since 2022 and above its own 5.5% forecast. Electronics and software sales rose 18.4%, online sales rose 13.7% and in-store sales rose 2.9%. Visa reported sales growth of 5%, ahead of a 4.5% forecast, though inflation-adjusted growth was only 1.7%. Adobe's data showed online sales up 8.6%. Mastercard economist Michelle Meyer noted that roughly half of the headline gain reflects higher prices. The National Retail Federation still forecasts 4.2% growth for the season. Official December retail sales data are due on January 15."
+    },
+    {
+      "title": "Ares agrees to buy XPLR Infrastructure for about $1 billion",
+      "descr": "Ares Management has agreed to buy the publicly held units of XPLR Infrastructure, the renewable energy partnership formerly known as NextEra Energy Partners, for $11.00 each in cash. The price is roughly double the $5.51 closing price on December 23, and the units jumped about 96% on the news. The public units are valued at about $1.04 billion. Ares plans to inject about $1.5 billion of equity, while the operating company raises about $1.9 billion of new debt. Ares would hold about 70% of the operating company and NextEra Energy about 30%. The portfolio spans roughly 10 gigawatts across nearly 100 assets, and closing is expected in the second quarter of 2027."
+    },
+    {
+      "title": "DuPont adds Nelipak in a $1.625 billion cash deal",
+      "descr": "DuPont announced on December 21 that it will buy Nelipak, a Rhode Island maker of medical and pharmaceutical packaging, from Kohlberg for about $1.63 billion in cash. The price is roughly 15 times Nelipak's forecast 2026 adjusted EBITDA, or about 12 times when expected cost savings are included. Nelipak has about 1,800 employees and pro forma 2026 revenue of about $550 million. DuPont expects the deal to add to adjusted earnings per share in the first full year of ownership. Closing is expected in the second half of 2027, subject to regulatory approvals."
+    },
+    {
+      "title": "Ford widens its carbon monoxide warning on 704,152 SUVs",
+      "descr": "Ford updated its warning on December 23 for 2020 to 2022 Escape and 2021 to 2024 Bronco Sport models with 1.5-liter engines. The company now says exhaust fumes can enter the cabin while the vehicle is moving, not only during long idling. Owners who feel dizzy, nauseated or faint, or who get a headache, should get into fresh air and seek medical attention. The recall covers 704,152 vehicles in the US, and Ford estimates about 18% of them have the defect. Two deaths have been potentially linked to the problem. Dealers will inspect affected SUVs and replace a cracked catalytic converter at no cost, while a permanent remedy is still being developed. Interim notices went out in December, and Ford's timeline points to August 2027 for fix letters."
+    },
+    {
+      "title": "Winter storms test a near-record holiday travel season",
+      "descr": "AAA projected nearly 121.5 million Americans would travel at least 50 miles from home between December 23 and January 3, about 60,000 fewer than last year's record. Transportation Secretary Sean Duffy said more than 305,000 flights were scheduled between December 21 and 27, the busiest holiday season in 20 years. A powerful winter storm hit the East Coast around Christmas Eve, and FlightAware counted more than 7,000 delays and more than 1,300 cancellations on December 24 in one tally, while another report cited fewer cancellations for the same day. US airlines waived change fees. Travel stocks slipped on Monday as investors weighed the Cuba strikes."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "The Treasury sells five-year notes and seven-year notes this week, and the S&P CoreLogic Case-Shiller home price index is due on Tuesday at 9 a.m. ET. The Chicago PMI and the minutes of the Federal Reserve's December meeting arrive on Wednesday, with the minutes due at 2 p.m. ET. Weekly jobless claims follow on Thursday, with economists expecting about 189,000 versus 181,000 the week before. US markets are closed on Friday, January 1. The 10-year Treasury yield, which was near 5.04% on Monday, and any Chinese response to the new chip export law remain the main market risks. President Trump has said he will not veto the chip export bill, and reports differ on whether it has been signed, so the exact status is worth checking. This article is for information only and is not investment advice."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Staff Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "business",
   "topic": "AI Spending, Earnings and Deals",
   "slug": "oracle-beats-estimates-cash-burn-verizon-fidium-deals",
   "title": "Oracle Beats Estimates but Burns $24.4B as AI Funding Worries Linger",

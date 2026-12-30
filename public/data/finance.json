@@ -1,6 +1,57 @@
 [
   {
   "category": "finance",
+  "topic": "Stocks, Yields and Fed Minutes",
+  "slug": "stocks-slip-10-year-yield-5-micron-tech-selloff",
+  "title": "Stocks Slip as 10-Year Yield Tops 5% and Micron Leads Tech Lower",
+  "image": "/images/news-img/stocks-slip-10-year-yield-5-micron-tech-selloff.webp",
+  "date": "December 30, 2026",
+  "shortdescription": "Stocks fell for a second day as Micron led a tech selloff, the 10-year yield rose to 5.06%, and traders await Fed minutes and year-end data.",
+  "sub": [
+    {
+      "title": "Wall Street falls for a second day in the final week of 2026",
+      "descr": "US stocks closed lower on Tuesday, December 29, as big technology shares fell again. According to the Associated Press, the S&P 500 fell 25.57 points, or 0.3%, to 7,393.40, the Dow Jones Industrial Average lost 25.98 points, or 0.1%, to 50,455.94, and the Nasdaq composite dropped 154.30 points, or 0.6%, to 24,936.33. The Russell 2000 slipped 0.2% to 2,686.33. About 58% of the stocks in the S&P 500 closed in the red. For the holiday-shortened week so far, the S&P 500 is down 0.5%, the Dow is down 0.2% and the Nasdaq is down 1%. CNBC's market data showed the S&P 500 about 5.4% below its record close of October 6. Utilities and industrials did best, and communication services lagged."
+    },
+    {
+      "title": "Micron leads a chip and AI selloff",
+      "descr": "Micron fell 4.5%, according to AP, to about $712, on concerns that memory price growth is slowing, the Motley Fool reported. Astera Labs dropped 5.3%, Nvidia fell 1.2%, Alphabet lost 1.6% and Netflix slid 2.4%. The Fool's market wrap tied the weakness to doubts about how quickly spending on data centers and chips will turn into profits, along with higher borrowing costs, and said moderating memory prices do not necessarily signal a broader AI slowdown. There were winners: Cisco rose 2.1% to an all-time high on AI networking demand, Moderna gained 6.9% after a federal appeals court spared it an additional $1.3 billion patent payment, and Okta rose about 5%. Xerox fell 13.6% as its recent rally faded."
+    },
+    {
+      "title": "The 10-year Treasury yield climbs back above 5%",
+      "descr": "Treasury yields rose in the bond market. The 10-year yield reached 5.06% from 5.04% late Monday and briefly touched 5.10%, according to AP. CNBC reported that longer-dated yields led the move. The 10-year yield is still below the 24-year high of 5.31% it hit on October 5, but it has stayed near or above 5% for much of the month. The Federal Reserve raised its target range by a quarter point to 4.00% to 4.25% on December 9, and one report put the odds of another quarter-point hike at the January meeting at about 85%. That figure moves with every data release and comes from a single source, so it is a snapshot, not a forecast. Higher yields raise borrowing costs and make high-priced growth stocks harder to justify."
+    },
+    {
+      "title": "Travel stocks slip after the Cuba strikes; oil eases",
+      "descr": "Airlines and cruise operators fell after a US strike on a naval shipyard in Cuba, according to AP. Norwegian Cruise Line dropped 1.6% and American Airlines lost 0.7%. Brent crude fell 0.9% to $89.37 a barrel, which is still well above its pre-February level of about $72. Oil has been a main driver of inflation worries since the Iran war began, and traders are watching whether the Cuba operation adds a new risk premium. Market moves tied to geopolitical headlines have often faded within days, so the effect on travel shares is a short-term reading."
+    },
+    {
+      "title": "Gold falls as the dollar and yields firm",
+      "descr": "Gold fell 1.4% on Tuesday to about $3,553 an ounce, according to the Motley Fool's wrap; another market digest showed $3,555.50, so the exact settle depends on the source. A Reuters year-end review reported on December 18 that gold was down about 14% in 2026 and on track for its biggest annual drop since 2013, a fall that came after a strong run in the prior year. Higher real yields make non-interest-paying assets such as gold less attractive. Thin year-end trading can exaggerate moves, so single-day changes may reverse quickly."
+    },
+    {
+      "title": "Jobs and housing data give a mixed backdrop",
+      "descr": "AP noted that employers cut 6,000 jobs in November and that earlier payroll numbers were revised lower, a weaker labor backdrop at the same time the Fed has been raising rates. On housing, the latest Case-Shiller figures verified for this report are from September: the National Home Price Index rose 2.1% from a year earlier, while consumer prices rose 3.7%, so home prices fell in real terms for the 16th month in a row, according to S&P Dow Jones Indices. The October report was scheduled for release this week, but its figures could not be confirmed at the time of writing. Mortgage rates remain well above the levels buyers saw a year ago."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "The Federal Reserve is due to release the minutes of its December meeting on Wednesday, December 30, at 2 p.m. ET, with details on how officials weighed more hikes against slowing jobs growth. The Chicago PMI also arrives Wednesday, and weekly jobless claims follow on Thursday, December 31. US stock and bond markets are closed on Friday, January 1. JOLTS job openings for November are due January 5 and the December jobs report on January 8. The Fed's next policy meeting is January 26-27, 2027. One outlet listed the minutes for December 31, so confirm the date on the Fed's calendar. This article is for information only and is not investment advice or financial advice."
+    }
+  ],
+  "author": {
+    "name": "Robert Kim",
+    "role": "Finance Correspondent",
+    "bio": "",
+    "image": "/images/authors/robert-kim.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "finance",
   "topic": "Retail Sales, Dollar and Fed Hike Bets",
   "slug": "retail-sales-flat-dollar-21-month-high-fed-hike-bets",
   "title": "Retail Sales Flat as Dollar Hits 21-Month High and Fed Bets Build",

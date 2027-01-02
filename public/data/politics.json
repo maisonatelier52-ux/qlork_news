@@ -1,6 +1,57 @@
 [
   {
   "category": "politics",
+  "topic": "US Politics",
+  "slug": "democrats-iran-war-bill-new-congress-convenes",
+  "title": "Democrats Vow Iran War Bill as New Congress Convenes Sunday",
+  "image": "/images/news-img/democrats-iran-war-bill-new-congress-convenes.webp",
+  "date": "January 2, 2027",
+  "shortdescription": "New strikes on Iran set up a clash as Democrats take over Congress on Sunday, with Jeffries promising binding legislation to end the war early next week.",
+  "sub": [
+    {
+      "title": "New US and Israeli strikes hit Iran's leadership",
+      "descr": "The United States and Israel launched a fresh round of strikes on Iran on Friday, January 1, reigniting a war that began in February 2026. Trump told The New York Times the strikes hit \"what was believed to be a meeting\" that included Supreme Leader Mojtaba Khamenei and the head of the Revolutionary Guards, Ahmad Vahidi, and put the chance that both were killed at \"50-50, maybe 70-30.\" He added, \"We're not looking for a deal.\" Iranian state media said senior figure Saeed Jalili was killed. A senior US official told Axios that Israel believed Khamenei had died but had not confirmed it, and Tehran had not said anything on his fate at the time of writing. Treat the reports on Khamenei and Vahidi as unconfirmed until there is official word."
+    },
+    {
+      "title": "Democrats say binding legislation comes first",
+      "descr": "Incoming House Speaker Hakeem Jeffries pledged Friday night that Democrats will open their majority with legislation to halt the conflict. \"We will deploy every tool available to stop this endless war,\" he said, and promised action early next week. Incoming Senate Majority Leader Chuck Schumer called it \"a disastrous war\" that \"must end immediately.\" Sen. Chris Van Hollen said, \"Congress must act,\" and urged an immediate vote on ending hostilities with Iran and Cuba. Sen. Tim Kaine has said resolutions will also cover Cuba, Venezuela and boat strikes in the Caribbean, and that Democrats will use the power of the purse. \"Congress is not going to be appropriating funding for these wars unless the president seeks congressional authorization,\" he said."
+    },
+    {
+      "title": "Republicans and the White House defend the strikes",
+      "descr": "Most Republicans stood behind the president. Sen. Tom Cotton, the outgoing Intelligence Committee chairman, said Trump \"has a duty to confront this threat\" and that Iran \"can never be allowed to develop\" nuclear, biological or chemical weapons. Rep. Jim Jordan, who becomes House minority leader on Sunday, said Republicans \"will not waiver,\" according to The Hill. White House Chief of Staff Stephen Miller said Trump declassified intelligence showing an Iranian effort to assassinate US officials, and accused Democrats of seeking a \"surrender.\" Trump wrote on Truth Social that the intelligence showed he \"had an absolute duty to act.\" Some Republicans have wanted more process. After the Cuba strikes, Sen. Lisa Murkowski said administration officials need to \"secure legal authorization,\" and Sens. Todd Young and John Curtis asked for a briefing."
+    },
+    {
+      "title": "Can Democrats actually stop the war?",
+      "descr": "Passing a bill is one thing, and making it stick is another. The House has passed Iran war powers resolutions four times, and none has reined in the president. A veto override needs two-thirds of each chamber, or 290 House members and 67 senators, while Democrats will hold 260 and 56 seats, so they would need Republican votes. Outside a war powers resolution, Congress can also use the spending and defense bills to limit funding, something Democrats say they will try. Incoming Armed Services Chairman Jack Reed has said he plans to press Defense Secretary Pete Hegseth, and new Democratic chairs will have subpoena power. House Speaker Mike Johnson argued earlier in the war that Trump was \"fully within his authority as commander in chief,\" while Democrats say only Congress can authorize war."
+    },
+    {
+      "title": "A new Congress convenes on a Sunday",
+      "descr": "The 120th Congress begins at noon Eastern on Sunday, January 3. The House elects a speaker first, then swears in members, and the Senate swears in its new senators. Democrats will hold 260 of 435 House seats and 56 of 100 Senate seats, according to Gray DC. Jeffries, nominated 251-11 by his caucus in November, is expected to become the first Black speaker. House Republicans chose Jordan as their leader over Steve Scalise, 106-73. Schumer returns as majority leader, and Abdul El-Sayed is set to become the first Muslim-American senator. On the Democratic list for the first weeks: restoring enhanced Affordable Care Act tax credits, a ban on congressional stock trading, and rolling back Trump's tariffs."
+    },
+    {
+      "title": "The chip export bill became law without a signature",
+      "descr": "Trump declined to sign the Export Controls Modernization Act of 2026, calling it \"ridiculous\" and unnecessary, but did not veto it. Under the 10-day rule, Sundays excluded, it was set to become law on January 1. Congress passed it with no opposition: the House vote was 331-0 and the Senate approved it by unanimous consent. The measure tightens rules on advanced chips leaving the United States, and Beijing has warned of retaliation. It is only the third bill to become law without Trump's signature across his two terms, according to the Associated Press."
+    },
+    {
+      "title": "What to Watch Next",
+      "descr": "Watch Sunday's speaker vote, then the first House votes on Iran legislation early in the week. Look for whether any Republicans join Democrats, whether Trump vetoes a bill if one passes, and for official word on Khamenei's fate. Also watch for any Senate floor action on war powers resolutions on Cuba and Iran, and for the first hearings with Rubio and Hegseth. Details in fast-moving reports can change, so check official roll call pages and statements."
+    }
+  ],
+  "author": {
+    "name": "David Thompson",
+    "role": "News Reporter",
+    "bio": "",
+    "image": "/images/authors/david-thompson.webp",
+    "email": "",
+    "twitter": "",
+    "facebook": "",
+    "instagram": "",
+    "substack": "",
+    "medium": ""
+  }
+},
+  {
+  "category": "politics",
   "topic": "Epstein Veto Override, Lutnick Hearing and Farm Bill",
   "slug": "epstein-veto-override-lutnick-senate-farm-bill",
   "title": "Congress Overrides Trump's Epstein Veto as Lutnick Faces Senate",

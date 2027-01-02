@@ -37,7 +37,7 @@ const Footer: React.FC<FooterProps> = ({
   newsletterPlaceholder = "Your email address",
   newsletterButtonText = "Sign Up Now",
   termsText = "I have read and agree to the terms & conditions",
-  copyrightText = "Copyright 2026 Qlork. All Rights Reserved.",
+  copyrightText = "Copyright 2027 Qlork. All Rights Reserved.",
   socialLinks,
 }) => {
   const [email, setEmail] = useState("");
